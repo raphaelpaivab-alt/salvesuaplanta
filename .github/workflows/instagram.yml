@@ -20,7 +20,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  IG_USER_ID: ${{ secrets.IG_USER_ID }}
+  IG_USER_ID: ${{ vars.IG_USER_ID || secrets.IG_USER_ID }}
   IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
   META_GRAPH_VERSION: ${{ vars.META_GRAPH_VERSION }}
   MIDIA_URL_BASE: ${{ vars.MIDIA_URL_BASE }}

@@ -24,40 +24,83 @@
   "horarios": {
     "_por_que": "Brasil: acesso ao Instagram concentra 18h-24h (Opinion Box 2026); almoço 11h-13h e fim de semana de manhã/tarde (cut.pro BR 2026); meio da semana rende mais (Sprout 2026). Postar 1h antes do pico para o post já estar rodando nele. Revisar com os Insights da conta ao passar de 100 seguidores.",
     "rotina": {
-      "seg": {
-        "hora": "19:00",
-        "tipo": "carrossel"
-      },
-      "ter": {
-        "hora": "19:00",
-        "tipo": "reel"
-      },
-      "qua": {
-        "hora": "12:00",
-        "tipo": "carrossel"
-      },
-      "qui": {
-        "hora": "19:00",
-        "tipo": "reel"
-      },
-      "sex": {
-        "hora": "12:00",
-        "tipo": "carrossel"
-      },
-      "sab": {
-        "hora": "10:00",
-        "tipo": "reel"
-      },
-      "dom": {
-        "hora": "12:00",
-        "tipo": "carrossel"
-      }
+      "seg": [
+        {
+          "hora": "12:00",
+          "tipo": "carrossel"
+        },
+        {
+          "hora": "19:00",
+          "tipo": "reel"
+        }
+      ],
+      "ter": [
+        {
+          "hora": "12:00",
+          "tipo": "carrossel"
+        },
+        {
+          "hora": "19:00",
+          "tipo": "reel"
+        }
+      ],
+      "qua": [
+        {
+          "hora": "12:00",
+          "tipo": "carrossel"
+        },
+        {
+          "hora": "19:00",
+          "tipo": "reel"
+        }
+      ],
+      "qui": [
+        {
+          "hora": "12:00",
+          "tipo": "carrossel"
+        },
+        {
+          "hora": "19:00",
+          "tipo": "reel"
+        }
+      ],
+      "sex": [
+        {
+          "hora": "12:00",
+          "tipo": "carrossel"
+        },
+        {
+          "hora": "19:00",
+          "tipo": "reel"
+        }
+      ],
+      "sab": [
+        {
+          "hora": "10:00",
+          "tipo": "reel"
+        },
+        {
+          "hora": "16:00",
+          "tipo": "carrossel"
+        }
+      ],
+      "dom": [
+        {
+          "hora": "12:00",
+          "tipo": "carrossel"
+        },
+        {
+          "hora": "18:00",
+          "tipo": "reel"
+        }
+      ]
     },
     "story_repost": {
       "ligado": true,
       "horas_depois": 2
     },
-    "stories_proprios": false
+    "stories_proprios": false,
+    "_decisao": "31/12/2026: 2 posts por dia (pedido do Raphael, para crescer mais rapido). Almoco + noite nos dias uteis; manha + tarde no sabado; almoco + fim de tarde no domingo."
   },
   "proibido": [
     "cura",

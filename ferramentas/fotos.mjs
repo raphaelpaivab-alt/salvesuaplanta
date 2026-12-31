@@ -11,7 +11,7 @@ function chave(nome) {
   if (process.env[nome]) return process.env[nome];
   for (const f of ['.env', path.join(os.homedir(), 'maquina-de-criativos', '.env')]) {
     if (!fs.existsSync(f)) continue;
-    const m = fs.readFileSync(f, 'utf8').match(new RegExp(`^${nome}\\s*=\\s*(\\S+)`, 'm'));
+    const m = fs.readFileSync(f, 'utf8').match(new RegExp(`^${nome}[^\\S\\n]*=[^\\S\\n]*(\\S+)`, 'm'));
     if (m) return m[1];
   }
   return null;

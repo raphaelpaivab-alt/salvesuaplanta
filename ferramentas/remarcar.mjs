@@ -21,13 +21,15 @@ const tirar = (tipo) => {
 const d0 = new Date(inicio.getTime() - 3 * 3600e3); // relogio de Brasilia
 for (let dia = 0; restantes.length && dia < 400; dia++) {
   const d = new Date(Date.UTC(d0.getUTCFullYear(), d0.getUTCMonth(), d0.getUTCDate() + dia));
-  const slot = rotina[DIAS[d.getUTCDay()]];
-  if (!slot) continue;
-  const iso = `${d.toISOString().slice(0, 10)}T${slot.hora}:00-03:00`;
-  if (new Date(iso) < inicio) continue;
-  const p = tirar(slot.tipo);
-  p.quando = iso;
-  console.log(iso, DIAS[d.getUTCDay()], p.tipo.padEnd(9), p.id);
+  const slots = [rotina[DIAS[d.getUTCDay()]] || []].flat();
+  for (const slot of slots) {
+    if (!restantes.length) break;
+    const iso = `${d.toISOString().slice(0, 10)}T${slot.hora}:00-03:00`;
+    if (new Date(iso) < inicio) continue;
+    const p = tirar(slot.tipo);
+    p.quando = iso;
+    console.log(iso, DIAS[d.getUTCDay()], p.tipo.padEnd(9), p.id);
+  }
 }
 fila.posts.sort((a, b) => a.quando.localeCompare(b.quando));
 fs.writeFileSync(ARQ, JSON.stringify(fila, null, 2) + '\n', 'utf8');

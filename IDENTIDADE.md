@@ -75,13 +75,16 @@ Fase 2, quando o grupo abrir: CTA "Comente GRUPO que eu te mando o link". Isso p
 - 9:16, 15 a 25 segundos, gancho escrito no 1º segundo, uma frase curta por cena, último quadro "Salve e siga @salvesuaplanta".
 
 ### Ritmo semanal
-- 1 post por dia no feed, horário e formato fixos por dia (marca.json > horarios.rotina):
-  seg 19:00 carrossel · ter 19:00 reel · qua 12:00 carrossel · qui 19:00 reel · sex 12:00 carrossel · sáb 10:00 reel · dom 12:00 carrossel.
+- 2 posts por dia no feed, horários e formatos fixos (marca.json > horarios.rotina):
+  seg a sex 12:00 carrossel + 19:00 reel · sáb 10:00 reel + 16:00 carrossel · dom 12:00 carrossel + 18:00 reel.
+  Quando faltar reel, o horário usa carrossel (e vice-versa).
 - Por quê: no Brasil o acesso concentra das 18h às 24h, então postar às 19h deixa o post rodando no pico; almoço (11h-13h) e fim de semana de manhã/tarde também rendem; o meio da semana é o mais forte.
 - Stories: sem stories próprios enquanto a conta é pequena. O publicador reposta no story cada post do feed 2h depois (reel = o próprio vídeo; carrossel = a capa em 9:16).
 - Rever os horários nos Insights da conta ao passar de 100 seguidores.
 
 ## Histórico de decisões
-- 31/12/2026: rotina semanal fixa (3 reels + 4 carrosséis), stories só como repost do feed, sem enquetes por enquanto.
+- 31/12/2026: 2 posts por dia (pedido do Raphael, para crescer mais rápido). Stories só como repost do feed, sem enquetes por enquanto.
+- 31/12/2026: reels feitos com vídeo de banco (Pixabay) em vez de foto: cortes de 1,5 a 2 s, texto no meio da tela (fora da barra e da legenda do Instagram), entrada do texto subindo, final com pergunta para puxar comentário.
+- 31/12/2026: hashtags misturadas por post: 1 ampla do nicho + 1 ou 2 médias + 2 do assunto, sem repetir o mesmo conjunto em todo post.
 - 31/12/2026: padrão criado a partir da análise dos 5 perfis acima.
 - 31/12/2026: reels só com texto e trilha; narração, se houver, sempre com a voz da Raissa.

@@ -110,26 +110,30 @@ export function slideHtml(slide, n, total, formato = 'carrossel') {
 
 // Camada de texto de uma cena de reel (1080x1920, fundo transparente, vai por cima da foto).
 export function cenaReelHtml(cena, n, total) {
+  // Zona segura do Reels: o topo (~240px) tem a barra do app; a base (~520px) tem legenda e botões;
+  // a lateral direita tem os ícones. O texto fica no miolo da tela, por volta de 45% da altura.
   const final = Boolean(cena.final);
+  const tam = final ? 100 : cena.texto.length > 52 ? 84 : cena.texto.length > 36 ? 94 : 106;
   return `<!doctype html><html><head><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=${marca.fontes.titulo}:opsz,wght@9..144,800&family=${marca.fontes.texto}:wght@600&display=block" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=${marca.fontes.titulo}:opsz,wght@9..144,800&family=${marca.fontes.texto}:wght@600;700&display=block" rel="stylesheet">
 <style>
   *{margin:0;padding:0;box-sizing:border-box}
   html,body{width:1080px;height:1920px;overflow:hidden;background:transparent}
   body{font-family:'${marca.fontes.texto}',sans-serif;color:#fff;position:relative}
   .veu{position:absolute;inset:0;background:${final
-    ? `${c.escuro}D9`
-    : `linear-gradient(180deg,${c.escuro}66 0%,${c.escuro}00 22%,${c.escuro}00 45%,${c.escuro}E6 78%,${c.escuro}F5 100%)`}}
-  .selo{position:absolute;left:80px;top:150px;padding:16px 34px;border-radius:44px;background:${c.destaque};
-        font-size:34px;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
-  .txt{position:absolute;left:80px;right:80px;${final ? 'top:50%;transform:translateY(-50%);text-align:center' : 'bottom:330px'}}
-  h1{font-family:'${marca.fontes.titulo}',serif;font-weight:800;font-size:${final ? 104 : cena.texto.length > 48 ? 92 : 108}px;
-     line-height:1.12;word-spacing:.08em;text-shadow:0 4px 24px rgba(0,0,0,.35)}
+    ? `${c.escuro}C7`
+    : `linear-gradient(180deg,${c.escuro}8C 0%,${c.escuro}00 16%,${c.escuro}00 26%,${c.escuro}A6 40%,${c.escuro}B8 52%,${c.escuro}A6 64%,${c.escuro}00 80%,${c.escuro}59 100%)`}}
+  .selo{position:absolute;left:80px;top:270px;padding:16px 34px;border-radius:44px;background:${c.destaque};
+        font-size:34px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.25)}
+  .txt{position:absolute;left:80px;right:120px;top:880px;transform:translateY(-50%);${final ? 'text-align:center;left:90px;right:90px' : ''}}
+  h1{font-family:'${marca.fontes.titulo}',serif;font-weight:800;font-size:${tam}px;
+     line-height:1.12;word-spacing:.08em;text-shadow:0 4px 28px rgba(0,0,0,.45)}
   mark{background:${c.destaque};color:#fff;padding:0 .14em;border-radius:.12em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-  .rod{position:absolute;left:80px;right:80px;bottom:200px;display:flex;justify-content:space-between;font-size:32px;font-weight:600;opacity:.85}
+  .sub{margin-top:44px;font-size:42px;font-weight:700;opacity:.95}
+  .sub b{color:${c.claro || '#CFE8C8'}}
 </style></head><body><div class="veu"></div>
 ${cena.selo ? `<div class="selo">${esc(cena.selo)}</div>` : ''}
-<div class="txt">${final ? '<div style="font-size:140px;margin-bottom:30px">🌿</div>' : ''}<h1>${rico(cena.texto)}</h1></div>
-${final ? '' : `<div class="rod"><span>${esc(marca.arroba)}</span><span>${n}/${total}</span></div>`}
+<div class="txt">${final ? '<div style="font-size:120px;margin-bottom:24px">🌿</div>' : ''}<h1>${rico(cena.texto)}</h1>
+${final ? `<div class="sub">${cena.sub ? rico(cena.sub) : `Salve e siga <b>${esc(marca.arroba)}</b>`}</div>` : ''}</div>
 </body></html>`;
 }

@@ -22,13 +22,42 @@
     "#dicasdejardinagem"
   ],
   "horarios": {
-    "feed": [
-      "12:00",
-      "19:30"
-    ],
-    "stories": [
-      "09:00"
-    ]
+    "_por_que": "Brasil: acesso ao Instagram concentra 18h-24h (Opinion Box 2026); almoço 11h-13h e fim de semana de manhã/tarde (cut.pro BR 2026); meio da semana rende mais (Sprout 2026). Postar 1h antes do pico para o post já estar rodando nele. Revisar com os Insights da conta ao passar de 100 seguidores.",
+    "rotina": {
+      "seg": {
+        "hora": "19:00",
+        "tipo": "carrossel"
+      },
+      "ter": {
+        "hora": "19:00",
+        "tipo": "reel"
+      },
+      "qua": {
+        "hora": "12:00",
+        "tipo": "carrossel"
+      },
+      "qui": {
+        "hora": "19:00",
+        "tipo": "reel"
+      },
+      "sex": {
+        "hora": "12:00",
+        "tipo": "carrossel"
+      },
+      "sab": {
+        "hora": "10:00",
+        "tipo": "reel"
+      },
+      "dom": {
+        "hora": "12:00",
+        "tipo": "carrossel"
+      }
+    },
+    "story_repost": {
+      "ligado": true,
+      "horas_depois": 2
+    },
+    "stories_proprios": false
   },
   "proibido": [
     "cura",

@@ -75,10 +75,13 @@ Fase 2, quando o grupo abrir: CTA "Comente GRUPO que eu te mando o link". Isso p
 - 9:16, 15 a 25 segundos, gancho escrito no 1º segundo, uma frase curta por cena, último quadro "Salve e siga @salvesuaplanta".
 
 ### Ritmo semanal
-- 1 post por dia no feed (12:00 ou 19:30), alternando séries.
-- Story diário às 09:00: enquete ou quiz, que alimenta o algoritmo.
-- Meta: 1 reel a cada 2 posts quando o reel for automatizado (slides animados ou vídeo de banco gratuito com narração).
+- 1 post por dia no feed, horário e formato fixos por dia (marca.json > horarios.rotina):
+  seg 19:00 carrossel · ter 19:00 reel · qua 12:00 carrossel · qui 19:00 reel · sex 12:00 carrossel · sáb 10:00 reel · dom 12:00 carrossel.
+- Por quê: no Brasil o acesso concentra das 18h às 24h, então postar às 19h deixa o post rodando no pico; almoço (11h-13h) e fim de semana de manhã/tarde também rendem; o meio da semana é o mais forte.
+- Stories: sem stories próprios enquanto a conta é pequena. O publicador reposta no story cada post do feed 2h depois (reel = o próprio vídeo; carrossel = a capa em 9:16).
+- Rever os horários nos Insights da conta ao passar de 100 seguidores.
 
 ## Histórico de decisões
+- 31/12/2026: rotina semanal fixa (3 reels + 4 carrosséis), stories só como repost do feed, sem enquetes por enquanto.
 - 31/12/2026: padrão criado a partir da análise dos 5 perfis acima.
 - 31/12/2026: reels só com texto e trilha; narração, se houver, sempre com a voz da Raissa.

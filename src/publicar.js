@@ -5,6 +5,22 @@ import { cfg, ler, gravar } from './config.js';
 import { checarPost, checarUrls, legendaFinal } from './checar.js';
 import * as ig from './instagram.js';
 import { avisar } from './aviso.js';
+import fsNode from 'node:fs';
+const marca = JSON.parse(fsNode.readFileSync(new URL('../marca.json', import.meta.url), 'utf8'));
+
+// Depois de um post de feed, agenda o mesmo conteudo no story (sem stories proprios por enquanto).
+function agendarRepostStory(fila, post) {
+  const cfgRepost = marca.horarios?.story_repost;
+  if (!cfgRepost?.ligado || post.tipo === 'story' || post.story === false) return;
+  const midia = post.tipo === 'reel' ? post.video : post.story_midia || post.midias?.[0];
+  if (!midia) return;
+  const id = `${post.id}-story`;
+  if (fila.posts.some((p) => p.id === id)) return;
+  const quando = new Date(Date.now() + (cfgRepost.horas_depois ?? 2) * 3600e3);
+  const iso = new Date(quando.getTime() - 3 * 3600e3).toISOString().slice(0, 19) + '-03:00';
+  fila.posts.push({ id, tipo: 'story', origem: post.id, quando: iso, status: 'pendente', midias: [midia] });
+  console.log(`  story do post agendado para ${iso}`);
+}
 
 const SO_CHECAR = process.argv.includes('--checar');
 // Post atrasado mais de 6h (ex: GitHub fora do ar) e pulado para nao publicar fora de hora.
@@ -102,6 +118,7 @@ async function main() {
         post.link = link;
       } catch {}
       console.log(`✓ publicado ${post.id} ${link}`);
+      agendarRepostStory(fila, post);
       await avisar(`✅ Publicado: ${post.tipo} "${post.id}"\n${link}\n\nPara pausar tudo: defina PAUSADO=sim no GitHub.`);
     } catch (e) {
       post.tentativas = (post.tentativas || 0) + 1;

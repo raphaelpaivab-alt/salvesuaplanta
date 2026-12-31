@@ -163,7 +163,7 @@
     {
       "id": "2027-01-07-reel-teste-do-dedo",
       "tipo": "reel",
-      "quando": "2027-01-02T12:00:00-03:00",
+      "quando": "2026-12-31T14:25:19-03:00",
       "reel": {
         "trilha": "marca-arquivos/trilhas/trilha-leve.mp3",
         "cenas": [

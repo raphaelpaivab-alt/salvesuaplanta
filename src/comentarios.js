@@ -78,7 +78,7 @@ function spamObvio(texto) {
 async function main() {
   if (cfg.pausado) return console.log('PAUSADO=sim: nada sera respondido.');
   if (!ig.instagramConfigurado()) throw new Error('Configure IG_USER_ID e IG_ACCESS_TOKEN.');
-  if (!cfg.anthropicKey && !SIMULAR) throw new Error('Configure ANTHROPIC_API_KEY.');
+  if (!cfg.anthropicKey && !SIMULAR) return console.log('Sem ANTHROPIC_API_KEY: respostas automaticas desligadas por enquanto.');
 
   const estado = ler('conteudo/comentarios.json', { tratados: {} });
   const { username: eu } = await ig.minhaConta();

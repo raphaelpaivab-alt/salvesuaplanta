@@ -204,9 +204,12 @@
         "#regadeplantas",
         "#dicasdejardinagem"
       ],
-      "status": "pendente",
+      "status": "publicado",
       "video": "media/2027-01-07-reel-teste-do-dedo/reel.mp4",
-      "capa": "media/2027-01-07-reel-teste-do-dedo/capa.jpg"
+      "capa": "media/2027-01-07-reel-teste-do-dedo/capa.jpg",
+      "publicado_em": "2026-12-31T17:29:47.401Z",
+      "ig_media_id": "18172600588421558",
+      "link": "https://www.instagram.com/reel/Dhnw-8bN86T/"
     },
     {
       "id": "2027-01-08-sos-folha-amarela",

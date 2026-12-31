@@ -1,0 +1,58 @@
+{
+  "nome": "Salve Sua Planta",
+  "arroba": "@salvesuaplanta",
+  "bio": "🌿 Sua planta não precisa morrer\n💧 Dicas simples para casa e apartamento\n📲 Salve os posts e cuide melhor das suas",
+  "publico": "iniciantes, 25-50 anos, moram em casa ou apartamento, querem plantas bonitas sem complicação",
+  "tom": "amigo que entende de planta: simples, direto, bem-humorado, nunca professoral",
+  "cores": {
+    "fundo": "#F6F1E7",
+    "escuro": "#1F4D3A",
+    "folha": "#6BA368",
+    "destaque": "#C8693F",
+    "texto": "#24302A"
+  },
+  "fontes": {
+    "titulo": "Fraunces",
+    "texto": "Inter"
+  },
+  "hashtags_base": [
+    "#plantasdeapartamento",
+    "#jardinagemparainiciantes",
+    "#plantasemcasa",
+    "#dicasdejardinagem"
+  ],
+  "horarios": {
+    "feed": [
+      "12:00",
+      "19:30"
+    ],
+    "stories": [
+      "09:00"
+    ]
+  },
+  "proibido": [
+    "cura",
+    "remédio caseiro para",
+    "garantido",
+    "100% eficaz",
+    "veneno",
+    "agrotóxico",
+    "link na bio",
+    "compre",
+    "promoção",
+    "desconto"
+  ],
+  "identidade": {
+    "arquivo": "IDENTIDADE.md",
+    "series": [
+      "SOS PLANTA",
+      "ERRO COMUM",
+      "FICHA DA PLANTA",
+      "MITO OU VERDADE",
+      "PRA CADA CANTO",
+      "PASSO A PASSO"
+    ],
+    "max_hashtags": 5,
+    "gancho_max_caracteres": 90
+  }
+}

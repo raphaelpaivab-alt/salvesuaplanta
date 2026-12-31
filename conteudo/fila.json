@@ -1,0 +1,836 @@
+{
+  "posts": [
+    {
+      "id": "2027-01-05-erros-que-matam",
+      "tipo": "carrossel",
+      "quando": "2026-12-31T19:30:00-03:00",
+      "status": "pendente",
+      "slides": [
+        {
+          "tipo": "capa",
+          "emoji": "🪴",
+          "chamada": "Você provavelmente faz o nº 1",
+          "titulo": "5 erros que **matam** sua planta de apartamento",
+          "selo": "ERRO COMUM"
+        },
+        {
+          "tipo": "item",
+          "numero": 1,
+          "titulo": "Regar pelo calendário",
+          "texto": "Planta não bebe água às terças. Enfie o dedo 2 cm na terra: **seco, rega; úmido, espera.**"
+        },
+        {
+          "tipo": "item",
+          "numero": 2,
+          "titulo": "Vaso sem furo",
+          "texto": "A água acumula no fundo e **apodrece a raiz** em silêncio. Cachepô bonito? Coloque um vaso furado dentro."
+        },
+        {
+          "tipo": "item",
+          "numero": 3,
+          "titulo": "Água parada no prato",
+          "texto": "Esvazie o pratinho **30 minutos depois** de regar. Bom para a raiz, e não vira criadouro de mosquito."
+        },
+        {
+          "tipo": "item",
+          "numero": 4,
+          "titulo": "Planta de sol no canto escuro",
+          "texto": "Suculenta longe da janela estica, perde a cor e morre. Para cantos escuros: **jiboia, zamioculca e espada-de-são-jorge.**"
+        },
+        {
+          "tipo": "item",
+          "numero": 5,
+          "titulo": "Adubar planta doente",
+          "texto": "Planta fraca não consegue “comer”. **Primeiro ela se recupera**, depois você aduba."
+        },
+        {
+          "tipo": "final",
+          "titulo": "Salve para não esquecer",
+          "texto": "Qual desses você já cometeu? Conta nos comentários 👇"
+        }
+      ],
+      "legenda": "Sua planta está definhando? A culpa quase nunca é do “dedo podre”. 🌿\n\nQuase sempre é um destes 5 erros, e o nº 1 é o campeão:\n\n1️⃣ Regar pelo calendário, sem olhar a terra\n2️⃣ Vaso sem furo no fundo\n3️⃣ Água parada no pratinho\n4️⃣ Planta de sol no canto escuro\n5️⃣ Adubar planta doente\n\nArrasta para o lado e veja como corrigir cada um 👉\n\nMe conta: qual planta já morreu na sua mão? 👇\nSalva pra consultar depois 📌",
+      "hashtags": [
+        "#plantasdeapartamento",
+        "#jardinagemparainiciantes",
+        "#plantasemcasa",
+        "#cuidadoscomplantas",
+        "#dicasdejardinagem"
+      ],
+      "midias": [
+        "media/2027-01-05-erros-que-matam/01.jpg",
+        "media/2027-01-05-erros-que-matam/02.jpg",
+        "media/2027-01-05-erros-que-matam/03.jpg",
+        "media/2027-01-05-erros-que-matam/04.jpg",
+        "media/2027-01-05-erros-que-matam/05.jpg",
+        "media/2027-01-05-erros-que-matam/06.jpg",
+        "media/2027-01-05-erros-que-matam/07.jpg"
+      ]
+    },
+    {
+      "id": "2027-01-05-story-enquete-rega",
+      "tipo": "story",
+      "quando": "2027-01-01T09:00:00-03:00",
+      "status": "pendente",
+      "slides": [
+        {
+          "tipo": "story",
+          "emoji": "💧",
+          "chamada": "Teste rápido",
+          "titulo": "Você rega pelo calendário ou pela terra?",
+          "texto": "Hoje ao meio-dia tem post sobre o erro que **mais mata planta** em apartamento."
+        }
+      ],
+      "midias": [
+        "media/2027-01-05-story-enquete-rega/01.jpg"
+      ]
+    },
+    {
+      "id": "2027-01-06-ficha-zamioculca",
+      "tipo": "carrossel",
+      "quando": "2027-01-01T19:30:00-03:00",
+      "slides": [
+        {
+          "tipo": "capa",
+          "selo": "FICHA DA PLANTA",
+          "foto": "marca-arquivos/fotos/zamioculca.jpg",
+          "titulo": "Zamioculca: a planta que **aguenta** quase tudo",
+          "texto": "Pouca luz, pouca água e muito esquecimento."
+        },
+        {
+          "tipo": "ficha",
+          "titulo": "Zamioculca",
+          "cientifico": "Zamioculcas zamiifolia",
+          "linhas": [
+            {
+              "rotulo": "Luz",
+              "valor": "Luz indireta ou meia-sombra"
+            },
+            {
+              "rotulo": "Rega",
+              "valor": "Só com a terra **toda seca**"
+            },
+            {
+              "rotulo": "Onde",
+              "valor": "Sala, corredor, escritório"
+            },
+            {
+              "rotulo": "Pets",
+              "valor": "Irrita a boca se mastigada: deixe longe"
+            }
+          ]
+        },
+        {
+          "tipo": "item",
+          "numero": 1,
+          "titulo": "Ela guarda água",
+          "texto": "Embaixo da terra tem batatas que armazenam água. Por isso ela aguenta **semanas sem rega**."
+        },
+        {
+          "tipo": "item",
+          "numero": 2,
+          "titulo": "O que mata é o excesso",
+          "texto": "Folha amarela e caule mole quase sempre é **água demais**. Em geral, uma rega a cada 2 ou 3 semanas basta."
+        },
+        {
+          "tipo": "item",
+          "numero": 3,
+          "titulo": "Pouca luz não é escuro",
+          "texto": "Ela vive bem longe da janela, mas precisa de **claridade**. Cômodo sem luz nenhuma, nenhuma planta aguenta."
+        },
+        {
+          "tipo": "final"
+        }
+      ],
+      "legenda": "Zamioculca: a planta perfeita pra quem esquece de regar 🌿\n\nEla é das mais fáceis de manter em apartamento, e o maior risco é cuidar demais.\n\n1️⃣ Luz: indireta ou meia-sombra\n2️⃣ Rega: só quando a terra secar por completo\n3️⃣ Onde: sala, corredor ou escritório\n4️⃣ Atenção: irrita a boca de pets e crianças se mastigada\n\nVocê tem uma aí? Conta nos comentários há quanto tempo ela está com você 👇\nSalva pra consultar depois 📌",
+      "hashtags": [
+        "#plantasdeapartamento",
+        "#jardinagemparainiciantes",
+        "#plantasemcasa",
+        "#zamioculca",
+        "#plantasfaceis"
+      ],
+      "status": "pendente",
+      "midias": [
+        "media/2027-01-06-ficha-zamioculca/01.jpg",
+        "media/2027-01-06-ficha-zamioculca/02.jpg",
+        "media/2027-01-06-ficha-zamioculca/03.jpg",
+        "media/2027-01-06-ficha-zamioculca/04.jpg",
+        "media/2027-01-06-ficha-zamioculca/05.jpg",
+        "media/2027-01-06-ficha-zamioculca/06.jpg"
+      ]
+    },
+    {
+      "id": "2027-01-07-reel-teste-do-dedo",
+      "tipo": "reel",
+      "quando": "2027-01-02T12:00:00-03:00",
+      "reel": {
+        "trilha": "marca-arquivos/trilhas/trilha-leve.mp3",
+        "cenas": [
+          {
+            "foto": "marca-arquivos/fotos/reels/r1-a.jpg",
+            "selo": "PASSO A PASSO",
+            "texto": "Pare de regar sua planta no **dia fixo**",
+            "dur": 3.2
+          },
+          {
+            "foto": "marca-arquivos/fotos/reels/r1-b.jpg",
+            "texto": "Enfie o dedo **2 cm** na terra",
+            "dur": 3
+          },
+          {
+            "foto": "marca-arquivos/fotos/reels/r1-c.jpg",
+            "texto": "Seca? **Rega** até a água sair pelo furo",
+            "dur": 3.2
+          },
+          {
+            "foto": "marca-arquivos/fotos/reels/r1-d.jpg",
+            "texto": "Úmida? **Espera** mais uns dias",
+            "dur": 3
+          },
+          {
+            "foto": "marca-arquivos/fotos/reels/r1-b.jpg",
+            "texto": "Salve e siga **@salvesuaplanta**",
+            "final": true,
+            "dur": 2.6
+          }
+        ]
+      },
+      "legenda": "O jeito mais simples de saber a hora de regar 👆\n\nPlanta não bebe água por calendário. O teste do dedo funciona pra quase todas:\n\n1️⃣ Enfie o dedo uns 2 cm na terra\n2️⃣ Seca: regue até a água sair pelo furo do vaso\n3️⃣ Úmida: espere mais uns dias e teste de novo\n\nVocê rega por dia fixo ou já faz o teste? 👇\nSalva pra consultar depois 📌",
+      "hashtags": [
+        "#plantasdeapartamento",
+        "#jardinagemparainiciantes",
+        "#plantasemcasa",
+        "#regadeplantas",
+        "#dicasdejardinagem"
+      ],
+      "status": "pendente",
+      "video": "media/2027-01-07-reel-teste-do-dedo/reel.mp4",
+      "capa": "media/2027-01-07-reel-teste-do-dedo/capa.jpg"
+    },
+    {
+      "id": "2027-01-08-sos-folha-amarela",
+      "tipo": "carrossel",
+      "quando": "2027-01-03T19:30:00-03:00",
+      "slides": [
+        {
+          "tipo": "capa",
+          "selo": "SOS PLANTA",
+          "foto": "marca-arquivos/fotos/folha-amarela.jpg",
+          "titulo": "Folha **amarela**? Veja as 4 causas",
+          "texto": "E o que fazer em cada uma."
+        },
+        {
+          "tipo": "item",
+          "numero": 1,
+          "titulo": "Água demais",
+          "texto": "A causa nº 1. Folha amarela e **mole**, terra sempre úmida. Pare de regar até a terra secar."
+        },
+        {
+          "tipo": "item",
+          "numero": 2,
+          "titulo": "Falta de luz",
+          "texto": "Folhas amarelam e caem, a planta fica rala. Leve para **mais perto da janela**."
+        },
+        {
+          "tipo": "item",
+          "numero": 3,
+          "titulo": "Folha velha",
+          "texto": "Uma folha de baixo amarelando de vez em quando é **normal**. A planta está trocando de folha."
+        },
+        {
+          "tipo": "item",
+          "numero": 4,
+          "titulo": "Falta de nutriente",
+          "texto": "Folhas novas nascem pálidas e a planta para de crescer. Hora de **adubar** com adubo para plantas de folha."
+        },
+        {
+          "tipo": "final"
+        }
+      ],
+      "legenda": "Folha amarela não é sentença de morte 🍂\n\nAntes de mexer na planta, descubra a causa. Quase sempre é uma destas:\n\n1️⃣ Água demais (a mais comum)\n2️⃣ Falta de luz\n3️⃣ Folha velha (normal, se for uma de cada vez)\n4️⃣ Falta de nutriente\n\nArrasta pro lado e veja o que fazer em cada caso 👉\n\nQual planta sua está com folha amarela? Conta aqui 👇\nSalva pra consultar depois 📌",
+      "hashtags": [
+        "#plantasdeapartamento",
+        "#jardinagemparainiciantes",
+        "#plantasemcasa",
+        "#folhaamarela",
+        "#cuidadoscomplantas"
+      ],
+      "status": "pendente",
+      "midias": [
+        "media/2027-01-08-sos-folha-amarela/01.jpg",
+        "media/2027-01-08-sos-folha-amarela/02.jpg",
+        "media/2027-01-08-sos-folha-amarela/03.jpg",
+        "media/2027-01-08-sos-folha-amarela/04.jpg",
+        "media/2027-01-08-sos-folha-amarela/05.jpg",
+        "media/2027-01-08-sos-folha-amarela/06.jpg"
+      ]
+    },
+    {
+      "id": "2027-01-09-canto-pouca-luz",
+      "tipo": "carrossel",
+      "quando": "2027-01-04T12:00:00-03:00",
+      "slides": [
+        {
+          "tipo": "capa",
+          "selo": "PRA CADA CANTO",
+          "foto": "marca-arquivos/fotos/pouca-luz.jpg",
+          "titulo": "5 plantas para apartamento com **pouca luz**"
+        },
+        {
+          "tipo": "item",
+          "numero": 1,
+          "titulo": "Zamioculca",
+          "texto": "A mais resistente da lista. Rega **só com a terra seca**."
+        },
+        {
+          "tipo": "item",
+          "numero": 2,
+          "titulo": "Espada-de-são-jorge",
+          "texto": "Aguenta canto com pouca claridade e **esquecimento**. Rega espaçada."
+        },
+        {
+          "tipo": "item",
+          "numero": 3,
+          "titulo": "Jiboia",
+          "texto": "Cresce rápido e **avisa** quando tem sede: as folhas murcham."
+        },
+        {
+          "tipo": "item",
+          "numero": 4,
+          "titulo": "Aglaonema",
+          "texto": "Folhas coloridas sem precisar de sol. Gosta de terra **levemente úmida**."
+        },
+        {
+          "tipo": "item",
+          "numero": 5,
+          "titulo": "Lírio-da-paz",
+          "texto": "Floresce até na meia-sombra. Murcha quando falta água e **volta** depois da rega."
+        },
+        {
+          "tipo": "final",
+          "titulo": "Salve para não esquecer",
+          "texto": "Pouca luz não é escuro: o canto precisa enxergar o céu pela janela. Várias delas fazem mal a pets se mastigadas."
+        }
+      ],
+      "legenda": "Seu apartamento é escuro? Essas 5 dão conta 🌿\n\nPouca luz não quer dizer escuro total: o lugar precisa receber claridade da janela.\n\n1️⃣ Zamioculca\n2️⃣ Espada-de-são-jorge\n3️⃣ Jiboia\n4️⃣ Aglaonema\n5️⃣ Lírio-da-paz\n\nTem pet em casa? Deixe todas fora do alcance, porque várias irritam se mastigadas.\n\nQual dessas você já tem aí? 👇\nSalva pra consultar depois 📌",
+      "hashtags": [
+        "#plantasdeapartamento",
+        "#jardinagemparainiciantes",
+        "#plantasemcasa",
+        "#plantasdesombra",
+        "#plantasdeinterior"
+      ],
+      "status": "pendente",
+      "midias": [
+        "media/2027-01-09-canto-pouca-luz/01.jpg",
+        "media/2027-01-09-canto-pouca-luz/02.jpg",
+        "media/2027-01-09-canto-pouca-luz/03.jpg",
+        "media/2027-01-09-canto-pouca-luz/04.jpg",
+        "media/2027-01-09-canto-pouca-luz/05.jpg",
+        "media/2027-01-09-canto-pouca-luz/06.jpg",
+        "media/2027-01-09-canto-pouca-luz/07.jpg"
+      ]
+    },
+    {
+      "id": "2027-01-10-reel-impossiveis-de-matar",
+      "tipo": "reel",
+      "quando": "2027-01-05T19:30:00-03:00",
+      "reel": {
+        "trilha": "marca-arquivos/trilhas/trilha-marimba.mp3",
+        "cenas": [
+          {
+            "foto": "marca-arquivos/fotos/reels/r2-a.jpg",
+            "selo": "PRA CADA CANTO",
+            "texto": "3 plantas quase **impossíveis** de matar",
+            "dur": 3.2
+          },
+          {
+            "foto": "marca-arquivos/fotos/reels/r2-b.jpg",
+            "texto": "1. **Zamioculca**: aguenta pouca luz e esquecimento",
+            "dur": 3.2
+          },
+          {
+            "foto": "marca-arquivos/fotos/reels/r2-c.jpg",
+            "texto": "2. **Espada-de-são-jorge**: rega bem espaçada",
+            "dur": 3.2
+          },
+          {
+            "foto": "marca-arquivos/fotos/reels/r2-d.jpg",
+            "texto": "3. **Jiboia**: as folhas murcham quando ela tem sede",
+            "dur": 3.2
+          },
+          {
+            "foto": "marca-arquivos/fotos/reels/r2-a.jpg",
+            "texto": "Salve e siga **@salvesuaplanta**",
+            "final": true,
+            "dur": 2.6
+          }
+        ]
+      },
+      "legenda": "Começando agora com plantas? Comece por estas 3 🪴\n\n1️⃣ Zamioculca: aguenta pouca luz e semanas sem água\n2️⃣ Espada-de-são-jorge: rega só quando a terra secar\n3️⃣ Jiboia: murcha quando tem sede e volta depois da rega\n\nO segredo das três é o mesmo: menos água do que você imagina.\n\nQual delas você já matou sem querer? 😅👇\nSalva pra consultar depois 📌",
+      "hashtags": [
+        "#plantasdeapartamento",
+        "#jardinagemparainiciantes",
+        "#plantasemcasa",
+        "#plantasfaceis",
+        "#jiboia"
+      ],
+      "status": "pendente",
+      "video": "media/2027-01-10-reel-impossiveis-de-matar/reel.mp4",
+      "capa": "media/2027-01-10-reel-impossiveis-de-matar/capa.jpg"
+    },
+    {
+      "id": "2027-01-11-mito-borra-de-cafe",
+      "tipo": "carrossel",
+      "quando": "2027-01-06T12:00:00-03:00",
+      "slides": [
+        {
+          "tipo": "capa",
+          "selo": "MITO OU VERDADE",
+          "foto": "marca-arquivos/fotos/borra-cafe.jpg",
+          "titulo": "Borra de café **aduba** mesmo?"
+        },
+        {
+          "tipo": "item",
+          "numero": 1,
+          "titulo": "Aduba? Em parte",
+          "texto": "Tem nitrogênio, mas libera **pouco e devagar**. Não substitui o adubo."
+        },
+        {
+          "tipo": "item",
+          "numero": 2,
+          "titulo": "Camada por cima? Mito",
+          "texto": "A borra **empedra e mofa** na superfície e atrapalha a água de chegar na raiz."
+        },
+        {
+          "tipo": "item",
+          "numero": 3,
+          "titulo": "O jeito certo",
+          "texto": "Deixe secar e misture **1 colher** na terra uma vez por mês, ou jogue na composteira."
+        },
+        {
+          "tipo": "item",
+          "numero": 4,
+          "titulo": "Espanta pragas? Não conte com isso",
+          "texto": "Não há prova de que funcione. Contra praga, o melhor é **olhar a planta** toda semana."
+        },
+        {
+          "tipo": "final"
+        }
+      ],
+      "legenda": "Borra de café na planta: ajuda ou atrapalha? ☕\n\nVeredito: ajuda um pouco, se for do jeito certo.\n\n1️⃣ Aduba? Em parte: pouco e devagar\n2️⃣ Camada grossa por cima? Mito: empedra e mofa\n3️⃣ Jeito certo: seca, 1 colher misturada na terra por mês\n4️⃣ Espanta praga? Não conte com isso\n\nVocê já usa borra de café nas suas plantas? 👇\nSalva pra consultar depois 📌",
+      "hashtags": [
+        "#plantasdeapartamento",
+        "#jardinagemparainiciantes",
+        "#plantasemcasa",
+        "#borradecafe",
+        "#adubocaseiro"
+      ],
+      "status": "pendente",
+      "midias": [
+        "media/2027-01-11-mito-borra-de-cafe/01.jpg",
+        "media/2027-01-11-mito-borra-de-cafe/02.jpg",
+        "media/2027-01-11-mito-borra-de-cafe/03.jpg",
+        "media/2027-01-11-mito-borra-de-cafe/04.jpg",
+        "media/2027-01-11-mito-borra-de-cafe/05.jpg",
+        "media/2027-01-11-mito-borra-de-cafe/06.jpg"
+      ]
+    },
+    {
+      "id": "2027-01-12-passo-muda-jiboia",
+      "tipo": "carrossel",
+      "quando": "2027-01-07T19:30:00-03:00",
+      "slides": [
+        {
+          "tipo": "capa",
+          "selo": "PASSO A PASSO",
+          "foto": "marca-arquivos/fotos/muda-jiboia.jpg",
+          "titulo": "Muda de jiboia **na água** em 5 passos"
+        },
+        {
+          "tipo": "item",
+          "numero": 1,
+          "titulo": "Ache o nó",
+          "texto": "É a **bolinha marrom** no caule, perto de onde sai a folha. É dali que nasce a raiz."
+        },
+        {
+          "tipo": "item",
+          "numero": 2,
+          "titulo": "Corte abaixo do nó",
+          "texto": "Um pedaço de 10 a 15 cm, com tesoura **limpa**, logo abaixo de um nó."
+        },
+        {
+          "tipo": "item",
+          "numero": 3,
+          "titulo": "Tire as folhas de baixo",
+          "texto": "Folha dentro da água **apodrece**. Deixe só os nós submersos."
+        },
+        {
+          "tipo": "item",
+          "numero": 4,
+          "titulo": "Luz e água limpa",
+          "texto": "Vidro perto da janela, sem sol direto. **Troque a água** uma vez por semana."
+        },
+        {
+          "tipo": "item",
+          "numero": 5,
+          "titulo": "Espere a raiz",
+          "texto": "Em 2 a 4 semanas aparecem raízes. Com **3 a 5 cm**, pode passar para a terra."
+        },
+        {
+          "tipo": "final"
+        }
+      ],
+      "legenda": "Uma jiboia vira várias, de graça 🌱\n\nÉ a muda mais fácil de fazer em casa:\n\n1️⃣ Ache o nó (a bolinha marrom no caule)\n2️⃣ Corte 10 a 15 cm logo abaixo dele\n3️⃣ Tire as folhas que ficariam na água\n4️⃣ Vidro com luz indireta e água trocada toda semana\n5️⃣ Raiz com 3 a 5 cm: pode ir pra terra\n\nJá fez muda na água? Comenta como ficou 👇\nSalva pra consultar depois 📌",
+      "hashtags": [
+        "#plantasdeapartamento",
+        "#jardinagemparainiciantes",
+        "#plantasemcasa",
+        "#jiboia",
+        "#mudadeplanta"
+      ],
+      "status": "pendente",
+      "midias": [
+        "media/2027-01-12-passo-muda-jiboia/01.jpg",
+        "media/2027-01-12-passo-muda-jiboia/02.jpg",
+        "media/2027-01-12-passo-muda-jiboia/03.jpg",
+        "media/2027-01-12-passo-muda-jiboia/04.jpg",
+        "media/2027-01-12-passo-muda-jiboia/05.jpg",
+        "media/2027-01-12-passo-muda-jiboia/06.jpg",
+        "media/2027-01-12-passo-muda-jiboia/07.jpg"
+      ]
+    },
+    {
+      "id": "2027-01-13-reel-vaso-sem-furo",
+      "tipo": "reel",
+      "quando": "2027-01-08T12:00:00-03:00",
+      "reel": {
+        "trilha": "marca-arquivos/trilhas/trilha-leve.mp3",
+        "cenas": [
+          {
+            "foto": "marca-arquivos/fotos/reels/r3-a.jpg",
+            "selo": "ERRO COMUM",
+            "texto": "Esse vaso bonito pode estar **matando** sua planta",
+            "dur": 3.4
+          },
+          {
+            "foto": "marca-arquivos/fotos/reels/r3-b.jpg",
+            "texto": "Sem furo, a água **acumula** no fundo",
+            "dur": 3
+          },
+          {
+            "foto": "marca-arquivos/fotos/reels/r3-c.jpg",
+            "texto": "A raiz fica encharcada e **apodrece**",
+            "dur": 3
+          },
+          {
+            "foto": "marca-arquivos/fotos/reels/r3-d.jpg",
+            "texto": "Solução: vaso **com furo** dentro do cachepô",
+            "dur": 3.4
+          },
+          {
+            "foto": "marca-arquivos/fotos/reels/r3-a.jpg",
+            "texto": "Salve e siga **@salvesuaplanta**",
+            "final": true,
+            "dur": 2.6
+          }
+        ]
+      },
+      "legenda": "O vaso sem furo é um dos maiores assassinos de planta 🪴\n\n1️⃣ A água da rega não tem por onde sair\n2️⃣ Ela fica parada no fundo\n3️⃣ A raiz encharca e apodrece em silêncio\n\nA solução é simples: plante num vaso com furo e coloque ele dentro do cachepô bonito. Depois da rega, esvazie a água que juntar.\n\nSeus vasos têm furo? 👇\nSalva pra consultar depois 📌",
+      "hashtags": [
+        "#plantasdeapartamento",
+        "#jardinagemparainiciantes",
+        "#plantasemcasa",
+        "#vasodeplanta",
+        "#dicasdejardinagem"
+      ],
+      "status": "pendente",
+      "video": "media/2027-01-13-reel-vaso-sem-furo/reel.mp4",
+      "capa": "media/2027-01-13-reel-vaso-sem-furo/capa.jpg"
+    },
+    {
+      "id": "2027-01-14-erro-rega-demais",
+      "tipo": "carrossel",
+      "quando": "2027-01-09T19:30:00-03:00",
+      "slides": [
+        {
+          "tipo": "capa",
+          "selo": "ERRO COMUM",
+          "foto": "marca-arquivos/fotos/rega.jpg",
+          "titulo": "5 sinais de que você está **regando demais**"
+        },
+        {
+          "tipo": "item",
+          "numero": 1,
+          "titulo": "Terra sempre úmida",
+          "texto": "Dias depois da rega e a terra **continua molhada**. A raiz não respira."
+        },
+        {
+          "tipo": "item",
+          "numero": 2,
+          "titulo": "Folha amarela e mole",
+          "texto": "Folha de sede fica seca e crocante. A de água demais fica **mole**."
+        },
+        {
+          "tipo": "item",
+          "numero": 3,
+          "titulo": "Mosquinhas no vaso",
+          "texto": "Aquelas mosquinhas pretas adoram **terra encharcada**."
+        },
+        {
+          "tipo": "item",
+          "numero": 4,
+          "titulo": "Mofo e cheiro ruim",
+          "texto": "Mancha branca na terra ou **cheiro de podre** vindo do vaso."
+        },
+        {
+          "tipo": "item",
+          "numero": 5,
+          "titulo": "Base do caule escura",
+          "texto": "Caule mole e escuro perto da terra é **raiz apodrecendo**. Tire do vaso, corte o que estiver preto e troque a terra."
+        },
+        {
+          "tipo": "final"
+        }
+      ],
+      "legenda": "Mais planta morre de água demais do que de sede 💧\n\nFique de olho nestes sinais:\n\n1️⃣ Terra úmida dias depois da rega\n2️⃣ Folha amarela e mole\n3️⃣ Mosquinhas pretas no vaso\n4️⃣ Mofo ou cheiro ruim\n5️⃣ Base do caule escura e mole\n\nViu algum? Pare de regar e deixe a terra secar antes da próxima rega.\n\nQual desses sinais você já viu aí? 👇\nSalva pra consultar depois 📌",
+      "hashtags": [
+        "#plantasdeapartamento",
+        "#jardinagemparainiciantes",
+        "#plantasemcasa",
+        "#regadeplantas",
+        "#cuidadoscomplantas"
+      ],
+      "status": "pendente",
+      "midias": [
+        "media/2027-01-14-erro-rega-demais/01.jpg",
+        "media/2027-01-14-erro-rega-demais/02.jpg",
+        "media/2027-01-14-erro-rega-demais/03.jpg",
+        "media/2027-01-14-erro-rega-demais/04.jpg",
+        "media/2027-01-14-erro-rega-demais/05.jpg",
+        "media/2027-01-14-erro-rega-demais/06.jpg",
+        "media/2027-01-14-erro-rega-demais/07.jpg"
+      ]
+    },
+    {
+      "id": "2027-01-15-canto-sol-varanda",
+      "tipo": "carrossel",
+      "quando": "2027-01-10T12:00:00-03:00",
+      "slides": [
+        {
+          "tipo": "capa",
+          "selo": "PRA CADA CANTO",
+          "foto": "marca-arquivos/fotos/sol-varanda.jpg",
+          "titulo": "4 plantas que **amam** sol forte na varanda"
+        },
+        {
+          "tipo": "item",
+          "numero": 1,
+          "titulo": "Cactos e suculentas",
+          "texto": "Quanto mais sol, mais cor. Rega **só com a terra seca**."
+        },
+        {
+          "tipo": "item",
+          "numero": 2,
+          "titulo": "Alecrim",
+          "texto": "Tempero e planta de sol ao mesmo tempo. Não gosta de **terra encharcada**."
+        },
+        {
+          "tipo": "item",
+          "numero": 3,
+          "titulo": "Primavera (buganvília)",
+          "texto": "Floresce muito no sol pleno. Cresce bem em **vaso grande**."
+        },
+        {
+          "tipo": "item",
+          "numero": 4,
+          "titulo": "Hibisco",
+          "texto": "Flores grandes o ano todo com sol e **rega regular**."
+        },
+        {
+          "tipo": "final",
+          "titulo": "Salve para não esquecer",
+          "texto": "Planta que vinha da sombra vai para o sol **aos poucos**, para não queimar as folhas."
+        }
+      ],
+      "legenda": "Varanda que pega sol o dia todo? Aproveite ☀️\n\nEssas 4 gostam de sol forte:\n\n1️⃣ Cactos e suculentas\n2️⃣ Alecrim\n3️⃣ Primavera (buganvília)\n4️⃣ Hibisco\n\nDica: se a planta estava na sombra, leve para o sol aos poucos, em uma ou duas semanas, para não queimar.\n\nSua varanda pega sol de manhã ou à tarde? 👇\nSalva pra consultar depois 📌",
+      "hashtags": [
+        "#plantasdeapartamento",
+        "#jardinagemparainiciantes",
+        "#plantasemcasa",
+        "#varandacomplantas",
+        "#plantasdesol"
+      ],
+      "status": "pendente",
+      "midias": [
+        "media/2027-01-15-canto-sol-varanda/01.jpg",
+        "media/2027-01-15-canto-sol-varanda/02.jpg",
+        "media/2027-01-15-canto-sol-varanda/03.jpg",
+        "media/2027-01-15-canto-sol-varanda/04.jpg",
+        "media/2027-01-15-canto-sol-varanda/05.jpg",
+        "media/2027-01-15-canto-sol-varanda/06.jpg"
+      ]
+    },
+    {
+      "id": "2027-01-16-reel-mito-quarto",
+      "tipo": "reel",
+      "quando": "2027-01-11T19:30:00-03:00",
+      "reel": {
+        "trilha": "marca-arquivos/trilhas/trilha-marimba.mp3",
+        "cenas": [
+          {
+            "foto": "marca-arquivos/fotos/reels/r4-a.jpg",
+            "selo": "MITO OU VERDADE",
+            "texto": "Planta no quarto faz **mal** à noite?",
+            "dur": 3.2
+          },
+          {
+            "foto": "marca-arquivos/fotos/reels/r4-b.jpg",
+            "texto": "À noite, a planta solta um pouco de **gás carbônico**",
+            "dur": 3.4
+          },
+          {
+            "foto": "marca-arquivos/fotos/reels/r4-c.jpg",
+            "texto": "Mas é **muito menos** do que uma pessoa dormindo do seu lado",
+            "dur": 3.6
+          },
+          {
+            "foto": "marca-arquivos/fotos/reels/r4-d.jpg",
+            "texto": "Veredito: **mito**. Pode ter planta no quarto",
+            "dur": 3.2
+          },
+          {
+            "foto": "marca-arquivos/fotos/reels/r4-a.jpg",
+            "texto": "Salve e siga **@salvesuaplanta**",
+            "final": true,
+            "dur": 2.6
+          }
+        ]
+      },
+      "legenda": "Pode dormir com planta no quarto? 🌙\n\nSim! É mito que faz mal.\n\n1️⃣ À noite, a planta respira e solta um pouco de gás carbônico\n2️⃣ A quantidade é muito menor do que a de uma pessoa ou de um pet no mesmo quarto\n3️⃣ Uma ou várias plantas no quarto não fazem mal à saúde\n\nSó deixe longe do alcance de pets e crianças as que são tóxicas se mastigadas.\n\nVocê tem planta no quarto? 👇\nSalva pra consultar depois 📌",
+      "hashtags": [
+        "#plantasdeapartamento",
+        "#jardinagemparainiciantes",
+        "#plantasemcasa",
+        "#mitoouverdade",
+        "#plantasdeinterior"
+      ],
+      "status": "pendente",
+      "video": "media/2027-01-16-reel-mito-quarto/reel.mp4",
+      "capa": "media/2027-01-16-reel-mito-quarto/capa.jpg"
+    },
+    {
+      "id": "2027-01-17-sos-ponta-marrom",
+      "tipo": "carrossel",
+      "quando": "2027-01-12T12:00:00-03:00",
+      "slides": [
+        {
+          "tipo": "capa",
+          "selo": "SOS PLANTA",
+          "foto": "marca-arquivos/fotos/ponta-marrom.jpg",
+          "titulo": "Ponta da folha **marrom**: o que é e como resolver"
+        },
+        {
+          "tipo": "item",
+          "numero": 1,
+          "titulo": "Ar seco",
+          "texto": "Ar-condicionado e vento secam a ponta primeiro. Afaste a planta da **saída de ar**."
+        },
+        {
+          "tipo": "item",
+          "numero": 2,
+          "titulo": "Rega irregular",
+          "texto": "Secar demais e depois encharcar estressa a planta. Faça o **teste do dedo** antes de regar."
+        },
+        {
+          "tipo": "item",
+          "numero": 3,
+          "titulo": "Adubo demais",
+          "texto": "Crosta branca na terra ou no vaso é **sal acumulado**. Regue bem para lavar e adube menos."
+        },
+        {
+          "tipo": "item",
+          "numero": 4,
+          "titulo": "Sol direto",
+          "texto": "Mancha marrom seca no meio da folha é **queimadura**. Mude para luz indireta."
+        },
+        {
+          "tipo": "item",
+          "numero": 5,
+          "titulo": "E a parte marrom?",
+          "texto": "Não volta a ficar verde. Corte só a ponta seca com **tesoura limpa**, seguindo o formato da folha."
+        },
+        {
+          "tipo": "final"
+        }
+      ],
+      "legenda": "Ponta da folha marrom? A planta está pedindo ajuda 🍃\n\nAs causas mais comuns:\n\n1️⃣ Ar seco (ar-condicionado e vento)\n2️⃣ Rega irregular\n3️⃣ Adubo demais\n4️⃣ Sol direto\n\nA parte marrom não volta a ficar verde: corte só a ponta seca com tesoura limpa, seguindo o formato da folha.\n\nQual planta sua está com a ponta marrom? 👇\nSalva pra consultar depois 📌",
+      "hashtags": [
+        "#plantasdeapartamento",
+        "#jardinagemparainiciantes",
+        "#plantasemcasa",
+        "#folhamarrom",
+        "#cuidadoscomplantas"
+      ],
+      "status": "pendente",
+      "midias": [
+        "media/2027-01-17-sos-ponta-marrom/01.jpg",
+        "media/2027-01-17-sos-ponta-marrom/02.jpg",
+        "media/2027-01-17-sos-ponta-marrom/03.jpg",
+        "media/2027-01-17-sos-ponta-marrom/04.jpg",
+        "media/2027-01-17-sos-ponta-marrom/05.jpg",
+        "media/2027-01-17-sos-ponta-marrom/06.jpg",
+        "media/2027-01-17-sos-ponta-marrom/07.jpg"
+      ]
+    },
+    {
+      "id": "2027-01-18-reel-falta-de-luz",
+      "tipo": "reel",
+      "quando": "2027-01-13T19:30:00-03:00",
+      "reel": {
+        "trilha": "marca-arquivos/trilhas/trilha-leve.mp3",
+        "cenas": [
+          {
+            "foto": "marca-arquivos/fotos/reels/r5-a.jpg",
+            "selo": "SOS PLANTA",
+            "texto": "Sua planta está **esticada** e sem cor?",
+            "dur": 3.2
+          },
+          {
+            "foto": "marca-arquivos/fotos/reels/r5-b.jpg",
+            "texto": "Caule fino, folha pequena e tudo **virado para a janela**",
+            "dur": 3.4
+          },
+          {
+            "foto": "marca-arquivos/fotos/reels/r5-c.jpg",
+            "texto": "Isso é **falta de luz**",
+            "dur": 2.8
+          },
+          {
+            "foto": "marca-arquivos/fotos/reels/r5-d.jpg",
+            "texto": "Leve para **mais perto da janela** e gire o vaso toda semana",
+            "dur": 3.6
+          },
+          {
+            "foto": "marca-arquivos/fotos/reels/r5-a.jpg",
+            "texto": "Salve e siga **@salvesuaplanta**",
+            "final": true,
+            "dur": 2.6
+          }
+        ]
+      },
+      "legenda": "Planta esticada, fininha e pendendo pro lado? 🌱\n\nÉ falta de luz. Ela está crescendo atrás da claridade.\n\n1️⃣ Caule fino e comprido entre as folhas\n2️⃣ Folhas novas pequenas e pálidas\n3️⃣ Tudo virado para a janela\n\nO que fazer: leve para mais perto da janela e gire o vaso toda semana, para crescer por igual.\n\nA sua está assim? Conta aqui 👇\nSalva pra consultar depois 📌",
+      "hashtags": [
+        "#plantasdeapartamento",
+        "#jardinagemparainiciantes",
+        "#plantasemcasa",
+        "#plantasdeinterior",
+        "#dicasdejardinagem"
+      ],
+      "status": "pendente",
+      "video": "media/2027-01-18-reel-falta-de-luz/reel.mp4",
+      "capa": "media/2027-01-18-reel-falta-de-luz/capa.jpg"
+    }
+  ]
+}

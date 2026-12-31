@@ -1,0 +1,72 @@
+name: Instagram automatico
+
+on:
+  schedule:
+    # A cada 30 min: publica o que venceu na fila (horarios definidos em conteudo/fila.json)
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+    inputs:
+      tarefa:
+        description: "O que rodar"
+        type: choice
+        options: [tudo, publicar, comentarios, checar-fila]
+        default: checar-fila
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instagram
+  cancel-in-progress: false
+
+env:
+  IG_USER_ID: ${{ secrets.IG_USER_ID }}
+  IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+  META_GRAPH_VERSION: ${{ vars.META_GRAPH_VERSION }}
+  MIDIA_URL_BASE: ${{ vars.MIDIA_URL_BASE }}
+  ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+  CLAUDE_MODELO: ${{ vars.CLAUDE_MODELO }}
+  TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+  TELEGRAM_AVISO_CHAT_ID: ${{ secrets.TELEGRAM_AVISO_CHAT_ID }}
+  # Botao de pausa: em Settings > Variables, crie PAUSADO = sim
+  PAUSADO: ${{ vars.PAUSADO }}
+
+jobs:
+  rodar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      - name: Checar fila
+        if: github.event_name == 'workflow_dispatch' && inputs.tarefa == 'checar-fila'
+        run: node src/publicar.js --checar
+
+      - name: Publicar o que venceu
+        if: github.event_name == 'schedule' || inputs.tarefa == 'tudo' || inputs.tarefa == 'publicar'
+        run: node src/publicar.js
+
+      # Comentarios: de hora em hora, das 8h as 22h de Brasilia (11-01 UTC), e no disparo manual
+      - name: Responder comentarios
+        if: ${{ !cancelled() && (github.event_name == 'schedule' || inputs.tarefa == 'tudo' || inputs.tarefa == 'comentarios') }}
+        run: |
+          H=$(date -u +%H); M=$(date -u +%M)
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            case "$H" in 02|03|04|05|06|07|08|09|10) echo "Madrugada: sem comentarios."; exit 0;; esac
+            [ "$M" -ge 30 ] && { echo "Comentarios so na primeira meia hora."; exit 0; }
+          fi
+          node src/comentarios.js
+
+      - name: Salvar estado
+        if: always()
+        run: |
+          git config user.name "insta-bot"
+          git config user.email "insta-bot@users.noreply.github.com"
+          git add conteudo/fila.json conteudo/comentarios.json 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "estado: $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push

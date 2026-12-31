@@ -2,8 +2,8 @@ name: Instagram automatico
 
 on:
   schedule:
-    # A cada 30 min: publica o que venceu na fila (horarios definidos em conteudo/fila.json)
-    - cron: "*/30 * * * *"
+    # A cada 30 min (minutos 7 e 37, fora do pico do GitHub): publica o que venceu na fila (horarios definidos em conteudo/fila.json)
+    - cron: "7,37 * * * *"
   workflow_dispatch:
     inputs:
       tarefa:

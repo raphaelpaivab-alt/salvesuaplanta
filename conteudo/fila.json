@@ -232,7 +232,7 @@
         "#plantasdesombra",
         "#plantasfaceis"
       ],
-      "status": "pendente",
+      "status": "publicado",
       "midias": [
         "media/2027-01-06-ficha-zamioculca/01.jpg",
         "media/2027-01-06-ficha-zamioculca/02.jpg",
@@ -241,7 +241,10 @@
         "media/2027-01-06-ficha-zamioculca/05.jpg",
         "media/2027-01-06-ficha-zamioculca/06.jpg"
       ],
-      "story_midia": "media/2027-01-06-ficha-zamioculca/story.jpg"
+      "story_midia": "media/2027-01-06-ficha-zamioculca/story.jpg",
+      "publicado_em": "2027-01-01T15:01:01.580Z",
+      "ig_media_id": "17979446526188473",
+      "link": "https://www.instagram.com/p/DhqE0BEpODP/"
     },
     {
       "id": "2027-01-10-reel-impossiveis-de-matar",
@@ -2102,6 +2105,16 @@
         "media/2027-01-25-erro-na-hora-de-adubar/07.jpg"
       ],
       "story_midia": "media/2027-01-25-erro-na-hora-de-adubar/story.jpg"
+    },
+    {
+      "id": "2027-01-06-ficha-zamioculca-story",
+      "tipo": "story",
+      "origem": "2027-01-06-ficha-zamioculca",
+      "quando": "2027-01-01T14:01:01-03:00",
+      "status": "pendente",
+      "midias": [
+        "media/2027-01-06-ficha-zamioculca/story.jpg"
+      ]
     }
   ]
 }

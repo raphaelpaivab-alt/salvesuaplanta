@@ -2,13 +2,14 @@
 //   node src/reel.js            monta os que faltam
 //   node src/reel.js --id X     (re)monta só um
 // Cada cena: 1 a 3 cortes de video (ou foto com zoom) + texto da marca entrando; cortes secos; trilha leve no volume certo.
-// Regra da marca: sem narração. Se um dia tiver narração, a voz é sempre a da Raissa (IDENTIDADE.md).
+// Reel narrado (modo 'narrado'): src/reel-narrado.js. Narração sempre com a voz da Raissa (IDENTIDADE.md).
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { RAIZ, ler } from './config.js';
 import { cenaReelHtml } from './modelo.js';
+import { montarNarrado } from './reel-narrado.js';
 
 const CHROME = [process.env.CHROME_PATH, 'C:/Program Files/Google/Chrome/Application/chrome.exe',
   'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe', '/usr/bin/google-chrome']
@@ -96,7 +97,7 @@ export function montarReel(post) {
   for (const post of fila.posts) {
     if (post.tipo !== 'reel' || post.status === 'publicado') continue;
     if (so ? post.id !== so : post.video && fs.existsSync(path.join(RAIZ, 'docs', post.video))) continue;
-    const r = montarReel(post);
+    const r = post.reel?.modo === 'narrado' ? montarNarrado(post) : montarReel(post);
     post.video = r.video;
     post.capa = r.capa;
     n++;

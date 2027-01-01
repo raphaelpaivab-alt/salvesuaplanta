@@ -82,7 +82,15 @@ Fase 2, quando o grupo abrir: CTA "Comente GRUPO que eu te mando o link". Isso p
 - Stories: sem stories próprios enquanto a conta é pequena. O publicador reposta no story cada post do feed 2h depois (reel = o próprio vídeo; carrossel = a capa em 9:16).
 - Rever os horários nos Insights da conta ao passar de 100 seguidores.
 
+## Reel narrado (nova edição, jan/2027)
+Modelo: os reels salvos na conta que mais engajaram (@manualdas.plantas: 92 mil curtidas e 23,8 mil salvamentos em 22 s; @thepip.br: passo a passo com pílulas; @ojardimquefala).
+- Uma imagem quente e aconchegante por cena (foto de banco com tom dourado e zoom lento), 1 ou 2 por planta.
+- Narração da Raissa (VoiceStudio, voz 81a50808), legenda amarela com contorno verde-escuro acompanhando a fala, no meio da tela.
+- Nome da planta numa pílula creme no alto ("1 · Zamioculca"); abertura e final com título em pílulas creme + verde-escuro.
+- 20 a 30 s; final com pergunta para comentar. Motor: src/reel-narrado.js (post.reel.modo = 'narrado').
+
 ## Histórico de decisões
+- 01/01/2027: nova edição no estilo dos reels salvos na @salvesuaplanta (narrado, imagem quente, legenda amarela, pílulas). Pedido do Raphael: "modele nesses estilos". Primeiro: 5 plantas quase impossíveis de matar, 01/01 às 19h.
 - 31/12/2026: 2 posts por dia (pedido do Raphael, para crescer mais rápido). Stories só como repost do feed, sem enquetes por enquanto.
 - 31/12/2026: reels feitos com vídeo de banco (Pixabay) em vez de foto: cortes de 1,5 a 2 s, texto no meio da tela (fora da barra e da legenda do Instagram), entrada do texto subindo, final com pergunta para puxar comentário.
 - 31/12/2026: hashtags misturadas por post: 1 ampla do nicho + 1 ou 2 médias + 2 do assunto, sem repetir o mesmo conjunto em todo post.

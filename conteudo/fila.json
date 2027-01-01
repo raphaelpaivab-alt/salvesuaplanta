@@ -251,6 +251,96 @@
       "tipo": "reel",
       "quando": "2027-01-01T19:00:00-03:00",
       "reel": {
+        "modo": "narrado",
+        "voz": "marca-arquivos/voz/r6",
+        "trilha": "marca-arquivos/trilhas/trilha-leve.mp3",
+        "cenas": [
+          {
+            "fotos": [
+              "marca-arquivos/fotos/reels/r6/sala-0.jpg"
+            ],
+            "titulo": [
+              [
+                "5 plantas quase",
+                "claro",
+                116
+              ],
+              [
+                "impossíveis",
+                "escuro",
+                124
+              ],
+              [
+                "de matar",
+                "escuro",
+                124
+              ]
+            ]
+          },
+          {
+            "fotos": [
+              "marca-arquivos/fotos/reels/r6/zz-0.jpg",
+              "marca-arquivos/fotos/reels/r6/zz-1.jpg"
+            ],
+            "pilula": "1 · Zamioculca"
+          },
+          {
+            "fotos": [
+              "marca-arquivos/fotos/reels/r6/espada-0.jpg",
+              "marca-arquivos/fotos/reels/r6/espada-1.jpg"
+            ],
+            "pilula": "2 · Espada-de-são-jorge"
+          },
+          {
+            "fotos": [
+              "marca-arquivos/fotos/reels/r6/jiboia-0.jpg",
+              "marca-arquivos/fotos/reels/r6/jiboia-1.jpg"
+            ],
+            "pilula": "3 · Jiboia"
+          },
+          {
+            "fotos": [
+              "marca-arquivos/fotos/reels/r6/cloro-0.jpg",
+              "marca-arquivos/fotos/reels/r6/cloro-1.jpg"
+            ],
+            "pilula": "4 · Clorofito"
+          },
+          {
+            "fotos": [
+              "marca-arquivos/fotos/reels/r6/aglao-0.jpg",
+              "marca-arquivos/fotos/reels/r6/aglao-1.jpg"
+            ],
+            "pilula": "5 · Aglaonema"
+          },
+          {
+            "fotos": [
+              "marca-arquivos/fotos/reels/r6/sala-1.jpg"
+            ],
+            "titulo": [
+              [
+                "Qual delas",
+                "claro",
+                124
+              ],
+              [
+                "você já tem? 👇",
+                "escuro",
+                116
+              ]
+            ]
+          }
+        ]
+      },
+      "legenda": "5 plantas quase impossíveis de matar 🪴\n\n1️⃣ Zamioculca: fica semanas sem água e aguenta canto escuro\n2️⃣ Espada-de-são-jorge: só rega quando a terra secar de vez\n3️⃣ Jiboia: murcha quando tem sede e volta depois da rega\n4️⃣ Clorofito: cresce rápido e ainda dá mudinhas\n5️⃣ Aglaonema: folha colorida e vive longe da janela\n\nO segredo de todas: menos água do que você imagina.\n\nQual delas você já tem em casa? Me conta aqui 👇\nSalva pra consultar depois 📌",
+      "hashtags": [
+        "#plantas",
+        "#plantasfaceis",
+        "#zamioculca",
+        "#jiboia",
+        "#plantasdeinterior"
+      ],
+      "status": "pendente",
+      "reel_antigo": {
         "trilha": "marca-arquivos/trilhas/trilha-marimba.mp3",
         "cenas": [
           {
@@ -313,15 +403,6 @@
           }
         ]
       },
-      "legenda": "Começando agora com plantas? Comece por estas 3 🪴\n\n1️⃣ Zamioculca: aguenta pouca luz e semanas sem água\n2️⃣ Espada-de-são-jorge: rega só quando a terra secar\n3️⃣ Jiboia: murcha quando tem sede e volta depois da rega\n\nO segredo das três é o mesmo: menos água do que você imagina.\n\nQual delas você já matou sem querer? 😅👇\nSalva pra consultar depois 📌",
-      "hashtags": [
-        "#plantas",
-        "#plantasfaceis",
-        "#zamioculca",
-        "#espadadesaojorge",
-        "#jiboia"
-      ],
-      "status": "pendente",
       "video": "media/2027-01-10-reel-impossiveis-de-matar/reel.mp4",
       "capa": "media/2027-01-10-reel-impossiveis-de-matar/capa.jpg"
     },

@@ -1024,10 +1024,13 @@
       "tipo": "story",
       "origem": "2027-01-05-erros-que-matam",
       "quando": "2026-12-31T21:57:38-03:00",
-      "status": "pendente",
+      "status": "publicado",
       "midias": [
         "media/2027-01-05-erros-que-matam/story.jpg"
-      ]
+      ],
+      "publicado_em": "2027-01-01T01:00:39.066Z",
+      "ig_media_id": "18358689121264939",
+      "link": "https://www.instagram.com/stories/salvesuaplanta/4064659841796963297"
     }
   ]
 }

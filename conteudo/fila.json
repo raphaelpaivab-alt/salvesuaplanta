@@ -136,6 +136,19 @@
       "link": "https://www.instagram.com/p/DhoWkXLAN5W/"
     },
     {
+      "id": "2027-01-05-erros-que-matam-story",
+      "tipo": "story",
+      "origem": "2027-01-05-erros-que-matam",
+      "quando": "2026-12-31T21:57:38-03:00",
+      "status": "publicado",
+      "midias": [
+        "media/2027-01-05-erros-que-matam/story.jpg"
+      ],
+      "publicado_em": "2027-01-01T01:00:39.066Z",
+      "ig_media_id": "18358689121264939",
+      "link": "https://www.instagram.com/stories/salvesuaplanta/4064659841796963297"
+    },
+    {
       "id": "2027-01-05-story-enquete-rega",
       "tipo": "story",
       "quando": "2027-01-01T09:00:00-03:00",
@@ -830,9 +843,95 @@
       "story_midia": "media/2027-01-12-passo-muda-jiboia/story.jpg"
     },
     {
+      "id": "2027-01-19-reel-orquidea-sem-flor",
+      "tipo": "reel",
+      "reel": {
+        "trilha": "marca-arquivos/trilhas/trilha-leve.mp3",
+        "cenas": [
+          {
+            "selo": "SOS PLANTA",
+            "texto": "Orquídea sem flor **não** está morta",
+            "dur": 3.8,
+            "midia": [
+              {
+                "video": "marca-arquivos/videos/px151846.mp4",
+                "ini": 2
+              },
+              {
+                "foto": "marca-arquivos/fotos/reels/orq-vaso.jpg"
+              }
+            ]
+          },
+          {
+            "texto": "Raiz firme, verde ou prateada? Ela está **viva**",
+            "dur": 4.6,
+            "midia": [
+              {
+                "foto": "marca-arquivos/fotos/reels/orq-raiz.jpg"
+              },
+              {
+                "foto": "marca-arquivos/fotos/reels/orq-raiz2.jpg"
+              }
+            ]
+          },
+          {
+            "texto": "Regue só quando a raiz ficar **prateada**",
+            "dur": 4,
+            "midia": [
+              {
+                "video": "marca-arquivos/videos/px117991.mp4",
+                "ini": 2
+              },
+              {
+                "video": "marca-arquivos/videos/px215689.mp4",
+                "ini": 1
+              }
+            ]
+          },
+          {
+            "texto": "Muita luz, **sem sol direto**, e paciência",
+            "dur": 4,
+            "midia": [
+              {
+                "video": "marca-arquivos/videos/px124749.mp4",
+                "ini": 2
+              },
+              {
+                "video": "marca-arquivos/videos/px216659.mp4",
+                "ini": 1
+              }
+            ]
+          },
+          {
+            "texto": "A sua já **voltou** a florir? 👇",
+            "final": true,
+            "dur": 3.5,
+            "midia": [
+              {
+                "video": "marca-arquivos/videos/px215689.mp4",
+                "ini": 3
+              }
+            ]
+          }
+        ]
+      },
+      "legenda": "Sua orquídea perdeu as flores? Não jogue fora 🌸\n\nA orquídea mais comum nas casas, a phalaenopsis, descansa depois da florada. Muita gente descarta a planta viva.\n\n1️⃣ Olhe a raiz: firme, verde ou prateada, está viva. Marrom e mole, apodreceu\n2️⃣ Regue só quando a raiz ficar prateada, e deixe escorrer bem\n3️⃣ Luz: clara, perto da janela, sem sol direto\n4️⃣ Paciência: pode levar meses até a próxima florada\n\nA sua já voltou a florir? Conta aqui 👇\nSalva pra consultar depois 📌",
+      "hashtags": [
+        "#orquideas",
+        "#phalaenopsis",
+        "#comocuidardeorquideas",
+        "#plantasemcasa",
+        "#jardinagem"
+      ],
+      "quando": "2027-01-05T19:00:00-03:00",
+      "status": "pendente",
+      "video": "media/2027-01-19-reel-orquidea-sem-flor/reel.mp4",
+      "capa": "media/2027-01-19-reel-orquidea-sem-flor/capa.jpg"
+    },
+    {
       "id": "2027-01-14-erro-rega-demais",
       "tipo": "carrossel",
-      "quando": "2027-01-05T19:00:00-03:00",
+      "quando": "2027-01-06T12:00:00-03:00",
       "slides": [
         {
           "tipo": "capa",
@@ -895,9 +994,99 @@
       "story_midia": "media/2027-01-14-erro-rega-demais/story.jpg"
     },
     {
+      "id": "2027-01-20-reel-mosquinha-no-vaso",
+      "tipo": "reel",
+      "reel": {
+        "trilha": "marca-arquivos/trilhas/trilha-marimba.mp3",
+        "cenas": [
+          {
+            "selo": "SOS PLANTA",
+            "texto": "Mosquinha preta **voando** no vaso?",
+            "dur": 3.8,
+            "midia": [
+              {
+                "video": "marca-arquivos/videos/px375215.mp4",
+                "ini": 1,
+                "x": 0.6
+              },
+              {
+                "video": "marca-arquivos/videos/px109225.mp4",
+                "ini": 3
+              }
+            ]
+          },
+          {
+            "texto": "Ela põe ovos na **terra molhada**",
+            "dur": 3.6,
+            "midia": [
+              {
+                "video": "marca-arquivos/videos/px127673.mp4",
+                "ini": 2
+              },
+              {
+                "video": "marca-arquivos/videos/px115298.mp4",
+                "ini": 1
+              }
+            ]
+          },
+          {
+            "texto": "Deixe secar os **2 cm de cima** antes de regar",
+            "dur": 4.4,
+            "midia": [
+              {
+                "video": "marca-arquivos/videos/px375215.mp4",
+                "ini": 4.5
+              },
+              {
+                "video": "marca-arquivos/videos/px72975.mp4",
+                "ini": 3
+              }
+            ]
+          },
+          {
+            "texto": "Armadilha **amarela** adesiva pega as adultas",
+            "dur": 4.2,
+            "midia": [
+              {
+                "video": "marca-arquivos/videos/px375226.mp4",
+                "ini": 1
+              },
+              {
+                "video": "marca-arquivos/videos/px375231.mp4",
+                "ini": 2
+              }
+            ]
+          },
+          {
+            "texto": "Já apareceu **aí**? 👇",
+            "final": true,
+            "dur": 3.5,
+            "midia": [
+              {
+                "video": "marca-arquivos/videos/px375231.mp4",
+                "ini": 4
+              }
+            ]
+          }
+        ]
+      },
+      "legenda": "Mosquinhas pretas saindo da terra do vaso? 🪰\n\nÉ o fungus gnat, e ele aparece quando a terra fica úmida demais.\n\n1️⃣ Deixe os 2 cm de cima da terra secarem antes de regar de novo\n2️⃣ Use armadilha amarela adesiva perto do vaso para pegar as adultas\n3️⃣ Jogue fora a água que sobra no pratinho\n4️⃣ Repita por algumas semanas, porque os ovos continuam nascendo\n\nJá apareceu na sua casa? 👇\nSalva pra consultar depois 📌",
+      "hashtags": [
+        "#plantas",
+        "#mosquinhadaplanta",
+        "#pragasdeplantas",
+        "#regadeplantas",
+        "#plantasdeapartamento"
+      ],
+      "quando": "2027-01-06T19:00:00-03:00",
+      "status": "pendente",
+      "video": "media/2027-01-20-reel-mosquinha-no-vaso/reel.mp4",
+      "capa": "media/2027-01-20-reel-mosquinha-no-vaso/capa.jpg"
+    },
+    {
       "id": "2027-01-15-canto-sol-varanda",
       "tipo": "carrossel",
-      "quando": "2027-01-06T12:00:00-03:00",
+      "quando": "2027-01-07T12:00:00-03:00",
       "slides": [
         {
           "tipo": "capa",
@@ -955,9 +1144,102 @@
       "story_midia": "media/2027-01-15-canto-sol-varanda/story.jpg"
     },
     {
+      "id": "2027-01-21-reel-borrifar-agua",
+      "tipo": "reel",
+      "reel": {
+        "trilha": "marca-arquivos/trilhas/trilha-leve.mp3",
+        "cenas": [
+          {
+            "selo": "MITO OU VERDADE",
+            "texto": "Borrifar água nas folhas **ajuda**?",
+            "dur": 3.8,
+            "midia": [
+              {
+                "video": "marca-arquivos/videos/px37187.mp4",
+                "ini": 3,
+                "x": 0.85
+              },
+              {
+                "video": "marca-arquivos/videos/px203878.mp4",
+                "ini": 2
+              }
+            ]
+          },
+          {
+            "texto": "A umidade só sobe **por alguns minutos**",
+            "dur": 4,
+            "midia": [
+              {
+                "video": "marca-arquivos/videos/px138222.mp4",
+                "ini": 3
+              },
+              {
+                "video": "marca-arquivos/videos/px375229.mp4",
+                "ini": 1,
+                "x": 0.7
+              }
+            ]
+          },
+          {
+            "texto": "E folha sempre molhada pode pegar **fungo**",
+            "dur": 4.2,
+            "midia": [
+              {
+                "video": "marca-arquivos/videos/px11463.mp4",
+                "ini": 3
+              },
+              {
+                "video": "marca-arquivos/videos/px74233.mp4",
+                "ini": 3
+              }
+            ]
+          },
+          {
+            "texto": "Funciona melhor **juntar as plantas** num canto",
+            "dur": 4.4,
+            "midia": [
+              {
+                "video": "marca-arquivos/videos/px375253.mp4",
+                "ini": 1,
+                "x": 0.3
+              },
+              {
+                "video": "marca-arquivos/videos/px375233.mp4",
+                "ini": 1,
+                "x": 0.8
+              }
+            ]
+          },
+          {
+            "texto": "Você **borrifa** as suas? 👇",
+            "final": true,
+            "dur": 3.5,
+            "midia": [
+              {
+                "video": "marca-arquivos/videos/px375237.mp4",
+                "ini": 1
+              }
+            ]
+          }
+        ]
+      },
+      "legenda": "Borrifar água na planta: ajuda ou é mito? 💦\n\nVeredito: quase mito. Refresca por uns minutos, mas não muda a umidade do ambiente.\n\n1️⃣ A água evapora rápido e o ar volta a ficar seco\n2️⃣ Folha molhada o tempo todo facilita fungo e mancha\n3️⃣ Plantas juntas num canto mantêm o ar mais úmido entre elas\n4️⃣ Em casa com ar muito seco, o umidificador é o que resolve\n\nVocê borrifa as suas? 👇\nSalva pra consultar depois 📌",
+      "hashtags": [
+        "#plantasdeinterior",
+        "#mitoouverdade",
+        "#umidadedoar",
+        "#cuidadoscomplantas",
+        "#jardinagemparainiciantes"
+      ],
+      "quando": "2027-01-07T19:00:00-03:00",
+      "status": "pendente",
+      "video": "media/2027-01-21-reel-borrifar-agua/reel.mp4",
+      "capa": "media/2027-01-21-reel-borrifar-agua/capa.jpg"
+    },
+    {
       "id": "2027-01-17-sos-ponta-marrom",
       "tipo": "carrossel",
-      "quando": "2027-01-06T19:00:00-03:00",
+      "quando": "2027-01-08T12:00:00-03:00",
       "slides": [
         {
           "tipo": "capa",
@@ -1020,17 +1302,806 @@
       "story_midia": "media/2027-01-17-sos-ponta-marrom/story.jpg"
     },
     {
-      "id": "2027-01-05-erros-que-matam-story",
-      "tipo": "story",
-      "origem": "2027-01-05-erros-que-matam",
-      "quando": "2026-12-31T21:57:38-03:00",
-      "status": "publicado",
-      "midias": [
-        "media/2027-01-05-erros-que-matam/story.jpg"
+      "id": "2027-01-22-reel-plantas-banheiro",
+      "tipo": "reel",
+      "reel": {
+        "trilha": "marca-arquivos/trilhas/trilha-marimba.mp3",
+        "cenas": [
+          {
+            "selo": "PRA CADA CANTO",
+            "texto": "3 plantas que **amam** banheiro com janela",
+            "dur": 4.2,
+            "midia": [
+              {
+                "foto": "marca-arquivos/fotos/reels/banh-a.jpg"
+              },
+              {
+                "foto": "marca-arquivos/fotos/reels/banh-b.jpg"
+              }
+            ]
+          },
+          {
+            "texto": "1. **Samambaia**: adora ar úmido",
+            "dur": 3.8,
+            "midia": [
+              {
+                "video": "marca-arquivos/videos/px375263.mp4",
+                "ini": 1
+              }
+            ]
+          },
+          {
+            "texto": "2. **Jiboia**: linda caindo da prateleira",
+            "dur": 4,
+            "midia": [
+              {
+                "foto": "marca-arquivos/fotos/reels/jiboia-b.jpg"
+              },
+              {
+                "video": "marca-arquivos/videos/px375255.mp4",
+                "ini": 3
+              }
+            ]
+          },
+          {
+            "texto": "3. **Lírio-da-paz**: luz suave e terra úmida",
+            "dur": 4,
+            "midia": [
+              {
+                "foto": "marca-arquivos/fotos/reels/lirio.jpg"
+              }
+            ]
+          },
+          {
+            "texto": "Seu banheiro **tem janela**? 👇",
+            "final": true,
+            "dur": 3.5,
+            "midia": [
+              {
+                "video": "marca-arquivos/videos/px31991.mp4",
+                "ini": 2
+              }
+            ]
+          }
+        ]
+      },
+      "legenda": "O banheiro pode ser o melhor canto pra planta 🚿\n\nO vapor do banho deixa o ar úmido, e estas 3 gostam disso:\n\n1️⃣ Samambaia: gosta de ar úmido e luz indireta\n2️⃣ Jiboia: cresce bem em prateleira e avisa quando tem sede\n3️⃣ Lírio-da-paz: vai bem na luz suave, com a terra levemente úmida\n\nPrecisa ter janela: sem claridade nenhuma, nenhuma delas aguenta. Jiboia e lírio-da-paz irritam a boca de pets, então deixe fora do alcance.\n\nSeu banheiro tem janela? 👇\nSalva pra consultar depois 📌",
+      "hashtags": [
+        "#decoracaocomplantas",
+        "#plantasnobanheiro",
+        "#samambaia",
+        "#liriodapaz",
+        "#plantasdeapartamento"
       ],
-      "publicado_em": "2027-01-01T01:00:39.066Z",
-      "ig_media_id": "18358689121264939",
-      "link": "https://www.instagram.com/stories/salvesuaplanta/4064659841796963297"
+      "quando": "2027-01-08T19:00:00-03:00",
+      "status": "pendente",
+      "video": "media/2027-01-22-reel-plantas-banheiro/reel.mp4",
+      "capa": "media/2027-01-22-reel-plantas-banheiro/capa.jpg"
+    },
+    {
+      "id": "2027-01-23-reel-regar-suculenta",
+      "tipo": "reel",
+      "reel": {
+        "trilha": "marca-arquivos/trilhas/trilha-leve.mp3",
+        "cenas": [
+          {
+            "selo": "PASSO A PASSO",
+            "texto": "Suculenta raramente morre de sede. Morre de **água**",
+            "dur": 4.6,
+            "midia": [
+              {
+                "video": "marca-arquivos/videos/px131023.mp4",
+                "ini": 2
+              },
+              {
+                "video": "marca-arquivos/videos/px68564.mp4",
+                "ini": 2
+              }
+            ]
+          },
+          {
+            "texto": "1. Regue a **terra**, não as folhas",
+            "dur": 3.8,
+            "midia": [
+              {
+                "foto": "marca-arquivos/fotos/reels/suc-a.jpg"
+              },
+              {
+                "video": "marca-arquivos/videos/px217692.mp4",
+                "ini": 1
+              }
+            ]
+          },
+          {
+            "texto": "2. Molhe até a água **sair pelo furo**",
+            "dur": 3.8,
+            "midia": [
+              {
+                "foto": "marca-arquivos/fotos/reels/suc-b.jpg"
+              }
+            ]
+          },
+          {
+            "texto": "3. Só regue de novo com a terra **toda seca**",
+            "dur": 4.4,
+            "midia": [
+              {
+                "video": "marca-arquivos/videos/px81073.mp4",
+                "ini": 2,
+                "x": 0.65
+              },
+              {
+                "foto": "marca-arquivos/fotos/reels/cacto.jpg"
+              }
+            ]
+          },
+          {
+            "texto": "Quantas você já **perdeu**? 😅👇",
+            "final": true,
+            "dur": 3.5,
+            "midia": [
+              {
+                "video": "marca-arquivos/videos/px68564.mp4",
+                "ini": 8
+              }
+            ]
+          }
+        ]
+      },
+      "legenda": "Sua suculenta apodrece e você não sabe por quê? 🌵\n\nEla guarda água nas folhas. Por isso sofre mais com excesso do que com sede.\n\n1️⃣ Regue a terra, não as folhas\n2️⃣ Molhe bem, até a água sair pelo furo do vaso\n3️⃣ Só regue de novo quando a terra secar por inteiro\n4️⃣ Folha enrugada é sede. Folha mole e transparente é água demais\n\nE nada de vaso sem furo!\n\nQuantas você já perdeu? 😅👇\nSalva pra consultar depois 📌",
+      "hashtags": [
+        "#suculentas",
+        "#cactosesuculentas",
+        "#comocuidardesuculentas",
+        "#regadeplantas",
+        "#plantasemcasa"
+      ],
+      "quando": "2027-01-09T10:00:00-03:00",
+      "status": "pendente",
+      "video": "media/2027-01-23-reel-regar-suculenta/reel.mp4",
+      "capa": "media/2027-01-23-reel-regar-suculenta/capa.jpg"
+    },
+    {
+      "id": "2027-01-19-ficha-espada",
+      "tipo": "carrossel",
+      "slides": [
+        {
+          "tipo": "capa",
+          "selo": "FICHA DA PLANTA",
+          "foto": "marca-arquivos/fotos/espada.jpg",
+          "titulo": "Espada-de-são-jorge: **difícil** de matar",
+          "texto": "Se você não exagerar na água."
+        },
+        {
+          "tipo": "ficha",
+          "titulo": "Espada-de-são-jorge",
+          "cientifico": "Dracaena trifasciata (antiga Sansevieria)",
+          "linhas": [
+            {
+              "rotulo": "Luz",
+              "valor": "De meia-sombra a sol da manhã"
+            },
+            {
+              "rotulo": "Rega",
+              "valor": "Só com a terra **toda seca**"
+            },
+            {
+              "rotulo": "Onde",
+              "valor": "Sala, quarto, entrada, varanda"
+            },
+            {
+              "rotulo": "Pets",
+              "valor": "Faz mal se mastigada: deixe longe"
+            }
+          ]
+        },
+        {
+          "tipo": "item",
+          "numero": 1,
+          "titulo": "Ela bebe pouco",
+          "texto": "As folhas grossas guardam água. Em geral, uma rega a cada **2 ou 3 semanas** basta."
+        },
+        {
+          "tipo": "item",
+          "numero": 2,
+          "titulo": "Base mole é alerta",
+          "texto": "Folha mole na base é **água demais**. Tire do vaso, corte o que apodreceu e troque a terra."
+        },
+        {
+          "tipo": "item",
+          "numero": 3,
+          "titulo": "Gosta de aperto",
+          "texto": "Vive bem em **vaso justo**. Troque só quando as raízes estiverem empurrando o vaso."
+        },
+        {
+          "tipo": "final"
+        }
+      ],
+      "legenda": "Espada-de-são-jorge: a planta pra quem vive esquecendo 🗡️🌿\n\nEla aguenta quase tudo, menos terra encharcada.\n\n1️⃣ Luz: de meia-sombra a sol da manhã\n2️⃣ Rega: só com a terra toda seca\n3️⃣ Vaso: justo e com furo\n4️⃣ Atenção: faz mal a cães e gatos se mastigada\n\nVocê tem a sua na entrada de casa? 👇\nSalva pra consultar depois 📌",
+      "hashtags": [
+        "#plantasemcasa",
+        "#espadadesaojorge",
+        "#sansevieria",
+        "#plantasfaceis",
+        "#plantasdeapartamento"
+      ],
+      "quando": "2027-01-09T16:00:00-03:00",
+      "status": "pendente",
+      "midias": [
+        "media/2027-01-19-ficha-espada/01.jpg",
+        "media/2027-01-19-ficha-espada/02.jpg",
+        "media/2027-01-19-ficha-espada/03.jpg",
+        "media/2027-01-19-ficha-espada/04.jpg",
+        "media/2027-01-19-ficha-espada/05.jpg",
+        "media/2027-01-19-ficha-espada/06.jpg"
+      ],
+      "story_midia": "media/2027-01-19-ficha-espada/story.jpg"
+    },
+    {
+      "id": "2027-01-20-sos-cochonilha",
+      "tipo": "carrossel",
+      "slides": [
+        {
+          "tipo": "capa",
+          "selo": "SOS PLANTA",
+          "foto": "marca-arquivos/fotos/cochonilha.jpg",
+          "titulo": "Algodãozinho **branco** na planta? É praga",
+          "texto": "O nome é cochonilha. Veja como tirar."
+        },
+        {
+          "tipo": "item",
+          "numero": 1,
+          "titulo": "Afaste das outras",
+          "texto": "Ela passa de uma planta para outra. **Separe** a que está com praga hoje mesmo."
+        },
+        {
+          "tipo": "item",
+          "numero": 2,
+          "titulo": "Teste o álcool",
+          "texto": "Passe álcool 70 em **uma folha só** e espere 1 dia. Algumas plantas queimam."
+        },
+        {
+          "tipo": "item",
+          "numero": 3,
+          "titulo": "Tire com cotonete",
+          "texto": "Se a folha ficou bem, toque cada pontinho branco com cotonete e álcool, **longe do sol**."
+        },
+        {
+          "tipo": "item",
+          "numero": 4,
+          "titulo": "Olhe os esconderijos",
+          "texto": "Embaixo das folhas e **no encontro** da folha com o caule."
+        },
+        {
+          "tipo": "item",
+          "numero": 5,
+          "titulo": "Repita toda semana",
+          "texto": "Uma vez só não resolve: nascem outras. Continue até passar **algumas semanas** sem ver nenhuma."
+        },
+        {
+          "tipo": "final"
+        }
+      ],
+      "legenda": "Pontinhos brancos que parecem algodão na planta? 🔍\n\nÉ a cochonilha. Ela suga a seiva e enfraquece a planta, mas dá pra controlar em casa se for no começo.\n\n1️⃣ Afaste a planta das outras\n2️⃣ Teste álcool 70 em uma folha e espere 1 dia\n3️⃣ Tire cada uma com cotonete, longe do sol\n4️⃣ Olhe embaixo das folhas e no encontro com o caule\n5️⃣ Repita toda semana\n\nJá teve isso em alguma planta? Qual? 👇\nSalva pra consultar depois 📌",
+      "hashtags": [
+        "#jardinagem",
+        "#cochonilha",
+        "#pragasdeplantas",
+        "#plantadoente",
+        "#cuidadoscomplantas"
+      ],
+      "quando": "2027-01-10T12:00:00-03:00",
+      "status": "pendente",
+      "midias": [
+        "media/2027-01-20-sos-cochonilha/01.jpg",
+        "media/2027-01-20-sos-cochonilha/02.jpg",
+        "media/2027-01-20-sos-cochonilha/03.jpg",
+        "media/2027-01-20-sos-cochonilha/04.jpg",
+        "media/2027-01-20-sos-cochonilha/05.jpg",
+        "media/2027-01-20-sos-cochonilha/06.jpg",
+        "media/2027-01-20-sos-cochonilha/07.jpg"
+      ],
+      "story_midia": "media/2027-01-20-sos-cochonilha/story.jpg"
+    },
+    {
+      "id": "2027-01-24-reel-limpar-folhas",
+      "tipo": "reel",
+      "reel": {
+        "trilha": "marca-arquivos/trilhas/trilha-marimba.mp3",
+        "cenas": [
+          {
+            "selo": "PASSO A PASSO",
+            "texto": "Você já **limpou** as folhas da sua planta?",
+            "dur": 4,
+            "midia": [
+              {
+                "video": "marca-arquivos/videos/px45780.mp4",
+                "ini": 1
+              },
+              {
+                "video": "marca-arquivos/videos/px45778.mp4",
+                "ini": 1
+              }
+            ]
+          },
+          {
+            "texto": "O pó **atrapalha** a luz de chegar na folha",
+            "dur": 4.2,
+            "midia": [
+              {
+                "video": "marca-arquivos/videos/px376336.mp4",
+                "ini": 0.5
+              },
+              {
+                "foto": "marca-arquivos/fotos/reels/monstera.jpg"
+              }
+            ]
+          },
+          {
+            "texto": "Pano macio e **úmido**, com a outra mão apoiando",
+            "dur": 4.6,
+            "midia": [
+              {
+                "video": "marca-arquivos/videos/px45780.mp4",
+                "ini": 5
+              },
+              {
+                "video": "marca-arquivos/videos/px45780.mp4",
+                "ini": 8.5
+              }
+            ]
+          },
+          {
+            "texto": "Só água: **nada** de óleo ou maionese",
+            "dur": 4,
+            "midia": [
+              {
+                "video": "marca-arquivos/videos/px45781.mp4",
+                "ini": 3,
+                "x": 0.85
+              },
+              {
+                "video": "marca-arquivos/videos/px375223.mp4",
+                "ini": 1
+              }
+            ]
+          },
+          {
+            "texto": "Há quanto tempo você **não limpa**? 👇",
+            "final": true,
+            "dur": 3.5,
+            "midia": [
+              {
+                "video": "marca-arquivos/videos/px375241.mp4",
+                "ini": 1
+              }
+            ]
+          }
+        ]
+      },
+      "legenda": "A folha da sua planta está com pó? Olha isso 🍃\n\nO pó tampa a folha e diminui a luz que ela aproveita.\n\n1️⃣ Umedeça um pano macio só com água\n2️⃣ Apoie a folha por baixo com a outra mão\n3️⃣ Passe de leve, da base até a ponta\n4️⃣ Nada de óleo, leite ou maionese: deixam resíduo e juntam mais pó\n\nAproveite e olhe embaixo da folha: é lá que as pragas se escondem. Folha com pelinhos, como a da violeta, limpe com pincel seco.\n\nHá quanto tempo você não limpa as suas? 👇\nSalva pra consultar depois 📌",
+      "hashtags": [
+        "#plantas",
+        "#limpezadefolhas",
+        "#ficuselastica",
+        "#cuidadoscomplantas",
+        "#plantasdeinterior"
+      ],
+      "quando": "2027-01-10T18:00:00-03:00",
+      "status": "pendente",
+      "video": "media/2027-01-24-reel-limpar-folhas/reel.mp4",
+      "capa": "media/2027-01-24-reel-limpar-folhas/capa.jpg"
+    },
+    {
+      "id": "2027-01-21-passo-terra-para-vaso",
+      "tipo": "carrossel",
+      "slides": [
+        {
+          "tipo": "capa",
+          "selo": "PASSO A PASSO",
+          "foto": "marca-arquivos/fotos/terra.jpg",
+          "titulo": "A mistura de terra que **não encharca**",
+          "texto": "Com 3 ingredientes fáceis de achar."
+        },
+        {
+          "tipo": "item",
+          "numero": 1,
+          "titulo": "2 partes de terra",
+          "texto": "Terra vegetal ou substrato pronto. Terra **do quintal** pura endurece no vaso."
+        },
+        {
+          "tipo": "item",
+          "numero": 2,
+          "titulo": "1 parte de húmus",
+          "texto": "Húmus de minhoca **alimenta** a planta aos poucos."
+        },
+        {
+          "tipo": "item",
+          "numero": 3,
+          "titulo": "1 parte que drena",
+          "texto": "Perlita ou areia grossa **de construção lavada**. Nunca areia de praia, que tem sal."
+        },
+        {
+          "tipo": "item",
+          "numero": 4,
+          "titulo": "Faça o teste",
+          "texto": "Molhe e aperte na mão. Deve formar um bolinho que **se desfaz** ao toque."
+        },
+        {
+          "tipo": "final",
+          "titulo": "Salve para não esquecer",
+          "texto": "Para cactos e suculentas, dobre a parte que drena."
+        }
+      ],
+      "legenda": "A terra do seu vaso vira barro quando molha? 🪴\n\nEssa mistura serve pra maioria das plantas de dentro de casa:\n\n1️⃣ 2 partes de terra vegetal ou substrato\n2️⃣ 1 parte de húmus de minhoca\n3️⃣ 1 parte de perlita ou areia grossa lavada\n4️⃣ Teste: molhe e aperte. O bolinho tem que se desfazer ao toque\n\nPara cactos e suculentas, dobre a parte que drena. Orquídea é diferente: ela vai em casca de pinus, não em terra.\n\nVocê mistura a sua ou usa pronta? 👇\nSalva pra consultar depois 📌",
+      "hashtags": [
+        "#jardinagem",
+        "#substrato",
+        "#terraparavasos",
+        "#humusdeminhoca",
+        "#jardinagemparainiciantes"
+      ],
+      "quando": "2027-01-11T12:00:00-03:00",
+      "status": "pendente",
+      "midias": [
+        "media/2027-01-21-passo-terra-para-vaso/01.jpg",
+        "media/2027-01-21-passo-terra-para-vaso/02.jpg",
+        "media/2027-01-21-passo-terra-para-vaso/03.jpg",
+        "media/2027-01-21-passo-terra-para-vaso/04.jpg",
+        "media/2027-01-21-passo-terra-para-vaso/05.jpg",
+        "media/2027-01-21-passo-terra-para-vaso/06.jpg"
+      ],
+      "story_midia": "media/2027-01-21-passo-terra-para-vaso/story.jpg"
+    },
+    {
+      "id": "2027-01-25-reel-hora-de-trocar-vaso",
+      "tipo": "reel",
+      "reel": {
+        "trilha": "marca-arquivos/trilhas/trilha-leve.mp3",
+        "cenas": [
+          {
+            "selo": "SOS PLANTA",
+            "texto": "3 sinais de que a planta **pede** vaso novo",
+            "dur": 4.2,
+            "midia": [
+              {
+                "foto": "marca-arquivos/fotos/reels/troca-a.jpg"
+              },
+              {
+                "video": "marca-arquivos/videos/px375215.mp4",
+                "ini": 2,
+                "x": 0.6
+              }
+            ]
+          },
+          {
+            "texto": "1. Raiz **saindo** pelo furo ou dando voltas",
+            "dur": 4,
+            "midia": [
+              {
+                "foto": "marca-arquivos/fotos/reels/troca-raiz.jpg"
+              },
+              {
+                "foto": "marca-arquivos/fotos/reels/troca-raiz2.jpg"
+              }
+            ]
+          },
+          {
+            "texto": "2. A água **passa direto** pela terra",
+            "dur": 3.6,
+            "midia": [
+              {
+                "video": "marca-arquivos/videos/px76263.mp4",
+                "ini": 13.2,
+                "x": 0.7
+              }
+            ]
+          },
+          {
+            "texto": "3. Ela **parou** de crescer",
+            "dur": 3.2,
+            "midia": [
+              {
+                "foto": "marca-arquivos/fotos/reels/parada.jpg"
+              }
+            ]
+          },
+          {
+            "texto": "Escolha um vaso só **2 a 4 cm** mais largo",
+            "dur": 4,
+            "midia": [
+              {
+                "foto": "marca-arquivos/fotos/reels/troca-c.jpg"
+              },
+              {
+                "foto": "marca-arquivos/fotos/reels/troca-b.jpg"
+              }
+            ]
+          },
+          {
+            "texto": "Qual a sua **está pedindo**? 👇",
+            "final": true,
+            "dur": 3.5,
+            "midia": [
+              {
+                "video": "marca-arquivos/videos/px375248.mp4",
+                "ini": 1,
+                "x": 0.7
+              }
+            ]
+          }
+        ]
+      },
+      "legenda": "Sua planta parou de crescer? Pode ser o vaso 🪴\n\nQuando a raiz ocupa tudo, falta espaço para a terra e para a água.\n\n1️⃣ Raiz saindo pelo furo ou dando voltas no vaso\n2️⃣ A água da rega passa direto e a terra seca rápido demais\n3️⃣ A planta parou de crescer mesmo com luz e rega certas\n\nNa troca, escolha um vaso com furo e só 2 a 4 cm mais largo. Vaso grande demais segura água e apodrece a raiz.\n\nQual planta sua está pedindo vaso novo? 👇\nSalva pra consultar depois 📌",
+      "hashtags": [
+        "#jardinagem",
+        "#trocadevaso",
+        "#vasodeplanta",
+        "#replantio",
+        "#jardinagemparainiciantes"
+      ],
+      "quando": "2027-01-11T19:00:00-03:00",
+      "status": "pendente",
+      "video": "media/2027-01-25-reel-hora-de-trocar-vaso/reel.mp4",
+      "capa": "media/2027-01-25-reel-hora-de-trocar-vaso/capa.jpg"
+    },
+    {
+      "id": "2027-01-22-canto-temperos-janela",
+      "tipo": "carrossel",
+      "slides": [
+        {
+          "tipo": "capa",
+          "selo": "PRA CADA CANTO",
+          "foto": "marca-arquivos/fotos/temperos.jpg",
+          "titulo": "5 temperos para a **janela** da cozinha"
+        },
+        {
+          "tipo": "item",
+          "numero": 1,
+          "titulo": "Manjericão",
+          "texto": "Quer bastante sol. Corte as **pontas com flor** para ele continuar dando folha."
+        },
+        {
+          "tipo": "item",
+          "numero": 2,
+          "titulo": "Cebolinha",
+          "texto": "Corte a uns 3 cm da terra e ela **brota de novo**."
+        },
+        {
+          "tipo": "item",
+          "numero": 3,
+          "titulo": "Salsinha",
+          "texto": "Aceita um pouco menos de sol. Tire sempre os **talos de fora** primeiro."
+        },
+        {
+          "tipo": "item",
+          "numero": 4,
+          "titulo": "Hortelã",
+          "texto": "Gosta de terra úmida e se espalha muito. Deixe **sozinha no vaso**."
+        },
+        {
+          "tipo": "item",
+          "numero": 5,
+          "titulo": "Alecrim",
+          "texto": "Muito sol e pouca água. **Não plante junto** com a hortelã: um quer seco, o outro úmido."
+        },
+        {
+          "tipo": "final",
+          "titulo": "Salve para não esquecer",
+          "texto": "A janela precisa pegar pelo menos 4 horas de sol por dia."
+        }
+      ],
+      "legenda": "Tempero fresco sem sair da cozinha 🌿\n\nCom uma janela que pegue pelo menos 4 horas de sol, dá pra ter:\n\n1️⃣ Manjericão: bastante sol, corte as flores\n2️⃣ Cebolinha: corte e ela brota de novo\n3️⃣ Salsinha: aceita um pouco menos de sol\n4️⃣ Hortelã: terra úmida e vaso só dela\n5️⃣ Alecrim: muito sol e pouca água\n\nQual desses não pode faltar na sua comida? 👇\nSalva pra consultar depois 📌",
+      "hashtags": [
+        "#hortaemcasa",
+        "#hortaemapartamento",
+        "#temperosfrescos",
+        "#manjericao",
+        "#plantasemcasa"
+      ],
+      "quando": "2027-01-12T12:00:00-03:00",
+      "status": "pendente",
+      "midias": [
+        "media/2027-01-22-canto-temperos-janela/01.jpg",
+        "media/2027-01-22-canto-temperos-janela/02.jpg",
+        "media/2027-01-22-canto-temperos-janela/03.jpg",
+        "media/2027-01-22-canto-temperos-janela/04.jpg",
+        "media/2027-01-22-canto-temperos-janela/05.jpg",
+        "media/2027-01-22-canto-temperos-janela/06.jpg",
+        "media/2027-01-22-canto-temperos-janela/07.jpg"
+      ],
+      "story_midia": "media/2027-01-22-canto-temperos-janela/story.jpg"
+    },
+    {
+      "id": "2027-01-23-mito-casca-de-ovo",
+      "tipo": "carrossel",
+      "slides": [
+        {
+          "tipo": "capa",
+          "selo": "MITO OU VERDADE",
+          "foto": "marca-arquivos/fotos/casca-ovo.jpg",
+          "titulo": "Casca de ovo **aduba** a planta?"
+        },
+        {
+          "tipo": "item",
+          "numero": 1,
+          "titulo": "Tem cálcio? Verdade",
+          "texto": "A casca é quase toda **carbonato de cálcio**."
+        },
+        {
+          "tipo": "item",
+          "numero": 2,
+          "titulo": "Age rápido? Mito",
+          "texto": "Em pedaços, ela demora **anos** para se desfazer na terra."
+        },
+        {
+          "tipo": "item",
+          "numero": 3,
+          "titulo": "Substitui adubo? Mito",
+          "texto": "Quase não tem nitrogênio, fósforo e potássio, que é o que a planta **mais usa**."
+        },
+        {
+          "tipo": "item",
+          "numero": 4,
+          "titulo": "O melhor jeito de usar",
+          "texto": "Lave, seque e bata até virar **pó fino**. Misture na terra ou jogue na composteira."
+        },
+        {
+          "tipo": "final"
+        }
+      ],
+      "legenda": "Casca de ovo no vaso: funciona ou é mito? 🥚\n\nVeredito: ajuda pouco e bem devagar. Não conte com ela como adubo.\n\n1️⃣ Tem cálcio? Verdade\n2️⃣ Age rápido? Mito: em pedaços, demora anos\n3️⃣ Substitui o adubo? Mito: falta nitrogênio, fósforo e potássio\n4️⃣ Jeito certo: lavada, seca e batida até virar pó\n\nVocê joga casca de ovo nas plantas? 👇\nSalva pra consultar depois 📌",
+      "hashtags": [
+        "#plantas",
+        "#cascadeovo",
+        "#adubocaseiro",
+        "#mitoouverdade",
+        "#compostagem"
+      ],
+      "quando": "2027-01-12T19:00:00-03:00",
+      "status": "pendente",
+      "midias": [
+        "media/2027-01-23-mito-casca-de-ovo/01.jpg",
+        "media/2027-01-23-mito-casca-de-ovo/02.jpg",
+        "media/2027-01-23-mito-casca-de-ovo/03.jpg",
+        "media/2027-01-23-mito-casca-de-ovo/04.jpg",
+        "media/2027-01-23-mito-casca-de-ovo/05.jpg",
+        "media/2027-01-23-mito-casca-de-ovo/06.jpg"
+      ],
+      "story_midia": "media/2027-01-23-mito-casca-de-ovo/story.jpg"
+    },
+    {
+      "id": "2027-01-24-canto-casa-com-pet",
+      "tipo": "carrossel",
+      "slides": [
+        {
+          "tipo": "capa",
+          "selo": "PRA CADA CANTO",
+          "foto": "marca-arquivos/fotos/pet.jpg",
+          "titulo": "5 plantas para quem tem **gato** ou cachorro",
+          "texto": "Nenhuma delas é tóxica para eles."
+        },
+        {
+          "tipo": "item",
+          "numero": 1,
+          "titulo": "Samambaia-americana",
+          "texto": "Gosta de ar úmido e **luz indireta**. Fica linda pendurada."
+        },
+        {
+          "tipo": "item",
+          "numero": 2,
+          "titulo": "Clorofito (gravatinha)",
+          "texto": "Cresce fácil e solta **mudinhas** penduradas. Os gatos adoram brincar com ele."
+        },
+        {
+          "tipo": "item",
+          "numero": 3,
+          "titulo": "Calathea",
+          "texto": "Folhas desenhadas que se **mexem** ao longo do dia. Terra levemente úmida."
+        },
+        {
+          "tipo": "item",
+          "numero": 4,
+          "titulo": "Peperômia",
+          "texto": "Pequena, boa para **prateleira**. Regue quando a terra secar por cima."
+        },
+        {
+          "tipo": "item",
+          "numero": 5,
+          "titulo": "Palmeira-areca",
+          "texto": "Enche um canto da sala. Quer **bastante claridade**."
+        },
+        {
+          "tipo": "final",
+          "titulo": "Salve para não esquecer",
+          "texto": "Mesmo não sendo tóxica, folha demais pode dar enjoo. Se o pet passar mal, procure o veterinário."
+        }
+      ],
+      "legenda": "Dá pra ter planta e pet na mesma casa? Dá sim 🐱🐶\n\nEstas 5 não são tóxicas para cães e gatos:\n\n1️⃣ Samambaia-americana\n2️⃣ Clorofito (gravatinha)\n3️⃣ Calathea\n4️⃣ Peperômia\n5️⃣ Palmeira-areca\n\nMesmo assim, se ele comer muita folha pode ter enjoo. Passou mal? Procure o veterinário. E confira sempre o nome da planta na hora de levar pra casa, porque o nome popular muda de região pra região.\n\nSeu pet mexe nas plantas? Conta aqui 👇\nSalva pra consultar depois 📌",
+      "hashtags": [
+        "#plantasemcasa",
+        "#plantaspetfriendly",
+        "#gatoseplantas",
+        "#clorofito",
+        "#plantasdeinterior"
+      ],
+      "quando": "2027-01-13T12:00:00-03:00",
+      "status": "pendente",
+      "midias": [
+        "media/2027-01-24-canto-casa-com-pet/01.jpg",
+        "media/2027-01-24-canto-casa-com-pet/02.jpg",
+        "media/2027-01-24-canto-casa-com-pet/03.jpg",
+        "media/2027-01-24-canto-casa-com-pet/04.jpg",
+        "media/2027-01-24-canto-casa-com-pet/05.jpg",
+        "media/2027-01-24-canto-casa-com-pet/06.jpg",
+        "media/2027-01-24-canto-casa-com-pet/07.jpg"
+      ],
+      "story_midia": "media/2027-01-24-canto-casa-com-pet/story.jpg"
+    },
+    {
+      "id": "2027-01-25-erro-na-hora-de-adubar",
+      "tipo": "carrossel",
+      "slides": [
+        {
+          "tipo": "capa",
+          "selo": "ERRO COMUM",
+          "foto": "marca-arquivos/fotos/adubo.jpg",
+          "titulo": "5 erros na hora de **adubar**"
+        },
+        {
+          "tipo": "item",
+          "numero": 1,
+          "titulo": "Pôr a mais",
+          "texto": "Dose maior **queima a raiz**. Siga a embalagem. Na dúvida, use metade."
+        },
+        {
+          "tipo": "item",
+          "numero": 2,
+          "titulo": "Adubar terra seca",
+          "texto": "Regue **antes**. Adubo em raiz seca machuca."
+        },
+        {
+          "tipo": "item",
+          "numero": 3,
+          "titulo": "Adubar planta doente",
+          "texto": "Raiz podre não aproveita adubo. Primeiro **descubra a causa**, depois adube."
+        },
+        {
+          "tipo": "item",
+          "numero": 4,
+          "titulo": "Logo depois da troca",
+          "texto": "Trocou de vaso? Espere **umas 4 semanas** para as raízes se ajeitarem."
+        },
+        {
+          "tipo": "item",
+          "numero": 5,
+          "titulo": "Nunca adubar",
+          "texto": "A terra do vaso se esgota. Adube enquanto a planta está **soltando folhas novas**."
+        },
+        {
+          "tipo": "final"
+        }
+      ],
+      "legenda": "Adubou e a planta piorou? Pode ser um destes erros 😬\n\nAdubo ajuda muito, mas na hora errada machuca a raiz.\n\n1️⃣ Pôr mais do que a embalagem manda\n2️⃣ Adubar com a terra seca\n3️⃣ Adubar planta doente\n4️⃣ Adubar logo depois de trocar de vaso\n5️⃣ Nunca adubar\n\nQual desses você já cometeu? 👇\nSalva pra consultar depois 📌",
+      "hashtags": [
+        "#jardinagem",
+        "#adubacao",
+        "#aduboparaplantas",
+        "#cuidadoscomplantas",
+        "#jardinagemparainiciantes"
+      ],
+      "quando": "2027-01-13T19:00:00-03:00",
+      "status": "pendente",
+      "midias": [
+        "media/2027-01-25-erro-na-hora-de-adubar/01.jpg",
+        "media/2027-01-25-erro-na-hora-de-adubar/02.jpg",
+        "media/2027-01-25-erro-na-hora-de-adubar/03.jpg",
+        "media/2027-01-25-erro-na-hora-de-adubar/04.jpg",
+        "media/2027-01-25-erro-na-hora-de-adubar/05.jpg",
+        "media/2027-01-25-erro-na-hora-de-adubar/06.jpg",
+        "media/2027-01-25-erro-na-hora-de-adubar/07.jpg"
+      ],
+      "story_midia": "media/2027-01-25-erro-na-hora-de-adubar/story.jpg"
     }
   ]
 }

@@ -2129,10 +2129,13 @@
       "tipo": "story",
       "origem": "2027-01-06-ficha-zamioculca",
       "quando": "2027-01-01T14:01:01-03:00",
-      "status": "pendente",
+      "status": "publicado",
       "midias": [
         "media/2027-01-06-ficha-zamioculca/story.jpg"
-      ]
+      ],
+      "publicado_em": "2027-01-01T17:15:31.406Z",
+      "ig_media_id": "18126599690075729",
+      "link": "https://www.instagram.com/stories/salvesuaplanta/4065150499942250881"
     },
     {
       "id": "2027-01-26-reel-3-impossiveis-de-matar",

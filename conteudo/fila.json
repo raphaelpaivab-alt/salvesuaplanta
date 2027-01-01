@@ -339,9 +339,12 @@
         "#jiboia",
         "#plantasdeinterior"
       ],
-      "status": "pendente",
+      "status": "publicado",
       "video": "media/2027-01-10-reel-impossiveis-de-matar/reel.mp4",
-      "capa": "media/2027-01-10-reel-impossiveis-de-matar/capa.jpg"
+      "capa": "media/2027-01-10-reel-impossiveis-de-matar/capa.jpg",
+      "publicado_em": "2027-01-01T22:01:21.699Z",
+      "ig_media_id": "18194654809416687",
+      "link": "https://www.instagram.com/reel/Dhq02VCPdfD/"
     },
     {
       "id": "2027-01-13-reel-vaso-sem-furo",
@@ -2215,6 +2218,16 @@
       "status": "pendente",
       "video": "media/2027-01-26-reel-3-impossiveis-de-matar/reel.mp4",
       "capa": "media/2027-01-26-reel-3-impossiveis-de-matar/capa.jpg"
+    },
+    {
+      "id": "2027-01-10-reel-impossiveis-de-matar-story",
+      "tipo": "story",
+      "origem": "2027-01-10-reel-impossiveis-de-matar",
+      "quando": "2027-01-01T21:01:22-03:00",
+      "status": "pendente",
+      "midias": [
+        "media/2027-01-10-reel-impossiveis-de-matar/reel.mp4"
+      ]
     }
   ]
 }

@@ -340,69 +340,6 @@
         "#plantasdeinterior"
       ],
       "status": "pendente",
-      "reel_antigo": {
-        "trilha": "marca-arquivos/trilhas/trilha-marimba.mp3",
-        "cenas": [
-          {
-            "selo": "PRA CADA CANTO",
-            "texto": "3 plantas quase **impossíveis** de matar",
-            "dur": 3.6,
-            "midia": [
-              {
-                "video": "marca-arquivos/videos/px375232.mp4",
-                "ini": 1
-              },
-              {
-                "video": "marca-arquivos/videos/px375267.mp4",
-                "ini": 2
-              }
-            ]
-          },
-          {
-            "texto": "1. **Zamioculca**: aguenta pouca luz e esquecimento",
-            "dur": 3.9,
-            "midia": [
-              {
-                "foto": "marca-arquivos/fotos/reels/r2-b.jpg"
-              }
-            ]
-          },
-          {
-            "texto": "2. **Espada-de-são-jorge**: rega bem espaçada",
-            "dur": 3.2,
-            "midia": [
-              {
-                "foto": "marca-arquivos/fotos/reels/r2-c.jpg"
-              }
-            ]
-          },
-          {
-            "texto": "3. **Jiboia**: as folhas murcham quando ela tem sede",
-            "dur": 4.6,
-            "midia": [
-              {
-                "video": "marca-arquivos/videos/px375255.mp4",
-                "ini": 1
-              },
-              {
-                "video": "marca-arquivos/videos/px375254.mp4",
-                "ini": 2
-              }
-            ]
-          },
-          {
-            "texto": "Qual delas você **já tem**? 👇",
-            "final": true,
-            "dur": 3.5,
-            "midia": [
-              {
-                "video": "marca-arquivos/videos/px375217.mp4",
-                "ini": 1
-              }
-            ]
-          }
-        ]
-      },
       "video": "media/2027-01-10-reel-impossiveis-de-matar/reel.mp4",
       "capa": "media/2027-01-10-reel-impossiveis-de-matar/capa.jpg"
     },
@@ -2196,6 +2133,85 @@
       "midias": [
         "media/2027-01-06-ficha-zamioculca/story.jpg"
       ]
+    },
+    {
+      "id": "2027-01-26-reel-3-impossiveis-de-matar",
+      "tipo": "reel",
+      "quando": "2027-01-14T19:00:00-03:00",
+      "reel": {
+        "trilha": "marca-arquivos/trilhas/trilha-marimba.mp3",
+        "cenas": [
+          {
+            "selo": "PRA CADA CANTO",
+            "texto": "3 plantas quase **impossíveis** de matar",
+            "dur": 3.6,
+            "midia": [
+              {
+                "video": "marca-arquivos/videos/px375232.mp4",
+                "ini": 1
+              },
+              {
+                "video": "marca-arquivos/videos/px375267.mp4",
+                "ini": 2
+              }
+            ]
+          },
+          {
+            "texto": "1. **Zamioculca**: aguenta pouca luz e esquecimento",
+            "dur": 3.9,
+            "midia": [
+              {
+                "foto": "marca-arquivos/fotos/reels/r2-b.jpg"
+              }
+            ]
+          },
+          {
+            "texto": "2. **Espada-de-são-jorge**: rega bem espaçada",
+            "dur": 3.2,
+            "midia": [
+              {
+                "foto": "marca-arquivos/fotos/reels/r2-c.jpg"
+              }
+            ]
+          },
+          {
+            "texto": "3. **Jiboia**: as folhas murcham quando ela tem sede",
+            "dur": 4.6,
+            "midia": [
+              {
+                "video": "marca-arquivos/videos/px375255.mp4",
+                "ini": 1
+              },
+              {
+                "video": "marca-arquivos/videos/px375254.mp4",
+                "ini": 2
+              }
+            ]
+          },
+          {
+            "texto": "Qual delas você **já tem**? 👇",
+            "final": true,
+            "dur": 3.5,
+            "midia": [
+              {
+                "video": "marca-arquivos/videos/px375217.mp4",
+                "ini": 1
+              }
+            ]
+          }
+        ]
+      },
+      "legenda": "Começando agora com plantas? Comece por estas 3 🪴\n\n1️⃣ Zamioculca: aguenta pouca luz e semanas sem água\n2️⃣ Espada-de-são-jorge: rega só quando a terra secar\n3️⃣ Jiboia: murcha quando tem sede e volta depois da rega\n\nO segredo das três é o mesmo: menos água do que você imagina.\n\nQual delas você já matou sem querer? 😅👇\nSalva pra consultar depois 📌",
+      "hashtags": [
+        "#plantas",
+        "#plantasfaceis",
+        "#zamioculca",
+        "#espadadesaojorge",
+        "#jiboia"
+      ],
+      "status": "pendente",
+      "video": "media/2027-01-26-reel-3-impossiveis-de-matar/reel.mp4",
+      "capa": "media/2027-01-26-reel-3-impossiveis-de-matar/capa.jpg"
     }
   ]
 }

@@ -106,6 +106,36 @@ export async function publicarDireto(arquivo, legenda) {
   return { publish_id: d.publish_id, status: st.status, privacidade, modo: 'direto' };
 }
 
+// Carrossel: o TikTok busca as fotos no nosso site (domínio verificado) e monta um post de fotos.
+// Rascunho (MEDIA_UPLOAD) ou direto (DIRECT_POST). As fotos precisam ser JPG/WEBP.
+const SITE = (process.env.MIDIA_URL_BASE || 'https://raphaelpaivab-alt.github.io/salvesuaplanta').replace(/\/+$/, '');
+export async function enviarFotos(p, direto = false) {
+  const t = await token();
+  const fotos = (p.midias || []).slice(0, 35).map((m) => `${SITE}/${m}`);
+  if (!fotos.length) throw new Error('carrossel sem fotos');
+  const titulo = (p.slides?.[0]?.titulo || '').replace(/\*\*/g, '').slice(0, 90);
+  const post_info = { title: titulo, description: legendaDe(p).slice(0, 4000), auto_add_music: true };
+  if (direto) {
+    const info = await api('/post/publish/creator_info/query/', {}, t);
+    const op = info.privacy_level_options || [];
+    Object.assign(post_info, { privacy_level: op.includes('PUBLIC_TO_EVERYONE') ? 'PUBLIC_TO_EVERYONE' : 'SELF_ONLY', disable_comment: false });
+  }
+  const d = await api('/post/publish/content/init/', {
+    post_info,
+    source_info: { source: 'PULL_FROM_URL', photo_cover_index: 0, photo_images: fotos },
+    post_mode: direto ? 'DIRECT_POST' : 'MEDIA_UPLOAD',
+    media_type: 'PHOTO',
+  }, t);
+  let st = {};
+  for (let i = 0; i < 30; i++) {
+    await new Promise((r) => setTimeout(r, 3000));
+    st = await api('/post/publish/status/fetch/', { publish_id: d.publish_id }, t);
+    if (/SEND_TO_USER_INBOX|PUBLISH_COMPLETE|FAILED/.test(st.status)) break;
+  }
+  if (st.status === 'FAILED') throw new Error('TikTok falhou: ' + st.fail_reason);
+  return { publish_id: d.publish_id, status: st.status, modo: direto ? 'direto' : 'rascunho', tipo: 'fotos' };
+}
+
 const legendaDe = (p) => [p.legenda, (p.hashtags || []).join(' ')].filter(Boolean).join('\n\n');
 
 const args = process.argv.slice(2);
@@ -124,11 +154,16 @@ if (process.argv[1] && import.meta.url.endsWith(path.basename(process.argv[1])))
     const id = args.find((a, i) => args[i - 1] === '--enviar');
     const alvos = id
       ? fila.posts.filter((p) => p.id === id)
-      : fila.posts.filter((p) => p.tipo === 'reel' && p.status === 'publicado' && !p.tiktok && p.video);
+      : fila.posts.filter((p) => p.status === 'publicado' && !p.tiktok &&
+          ((p.tipo === 'reel' && p.video) || (p.tipo === 'carrossel' && p.midias?.length)));
     for (const p of alvos) {
-      const arq = path.join(RAIZ, 'docs', p.video);
       try {
-        const r = direto ? await publicarDireto(arq, legendaDe(p)) : await enviarRascunho(arq);
+        let r;
+        if (p.tipo === 'carrossel') r = await enviarFotos(p, direto);
+        else {
+          const arq = path.join(RAIZ, 'docs', p.video);
+          r = direto ? await publicarDireto(arq, legendaDe(p)) : await enviarRascunho(arq);
+        }
         p.tiktok = { ...r, quando: new Date().toISOString() };
         console.log(`✓ ${p.id}: ${r.status}`);
       } catch (e) {

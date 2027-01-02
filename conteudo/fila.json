@@ -2269,10 +2269,13 @@
       "tipo": "story",
       "origem": "2027-01-13-reel-vaso-sem-furo",
       "quando": "2027-01-02T12:01:20-03:00",
-      "status": "pendente",
+      "status": "publicado",
       "midias": [
         "media/2027-01-13-reel-vaso-sem-furo/reel.mp4"
-      ]
+      ],
+      "publicado_em": "2027-01-02T15:16:05.813Z",
+      "ig_media_id": "18138687343696009",
+      "link": "https://www.instagram.com/stories/salvesuaplanta/4065814928521749914"
     }
   ]
 }

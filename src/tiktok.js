@@ -74,22 +74,60 @@ export async function enviarRascunho(arquivo) {
   return { publish_id: d.publish_id, status: st.status };
 }
 
+// Publicação direta no perfil (escopo video.publish). Enquanto o app não for aprovado pelo TikTok,
+// só aceita privacidade SELF_ONLY (post privado). Depois da aprovação, sai público.
+export async function publicarDireto(arquivo, legenda) {
+  const t = await token();
+  const info = await api('/post/publish/creator_info/query/', {}, t);
+  const opcoes = info.privacy_level_options || [];
+  const privacidade = opcoes.includes('PUBLIC_TO_EVERYONE') ? 'PUBLIC_TO_EVERYONE' : 'SELF_ONLY';
+  const buf = fs.readFileSync(arquivo);
+  const tam = buf.length;
+  const d = await api('/post/publish/video/init/', {
+    post_info: {
+      title: legenda.slice(0, 2200), privacy_level: privacidade,
+      disable_duet: false, disable_comment: false, disable_stitch: false, video_cover_timestamp_ms: 1000,
+    },
+    source_info: { source: 'FILE_UPLOAD', video_size: tam, chunk_size: tam, total_chunk_count: 1 },
+  }, t);
+  const up = await fetch(d.upload_url, {
+    method: 'PUT',
+    headers: { 'Content-Type': 'video/mp4', 'Content-Length': String(tam), 'Content-Range': `bytes 0-${tam - 1}/${tam}` },
+    body: buf,
+  });
+  if (!up.ok) throw new Error(`upload recusado: ${up.status} ${await up.text()}`);
+  let st = {};
+  for (let i = 0; i < 40; i++) {
+    await new Promise((r) => setTimeout(r, 3000));
+    st = await api('/post/publish/status/fetch/', { publish_id: d.publish_id }, t);
+    if (/PUBLISH_COMPLETE|FAILED/.test(st.status)) break;
+  }
+  if (st.status === 'FAILED') throw new Error('TikTok falhou: ' + st.fail_reason);
+  return { publish_id: d.publish_id, status: st.status, privacidade, modo: 'direto' };
+}
+
+const legendaDe = (p) => [p.legenda, (p.hashtags || []).join(' ')].filter(Boolean).join('\n\n');
+
 const args = process.argv.slice(2);
 if (process.argv[1] && import.meta.url.endsWith(path.basename(process.argv[1]))) {
   if (!KEY) throw new Error('Falta TIKTOK_CLIENT_KEY no .env');
   if (args[0] === '--link') {
-    console.log(`https://www.tiktok.com/v2/auth/authorize/?${form({ client_key: KEY, response_type: 'code', scope: 'user.info.basic,video.upload', redirect_uri: REDIRECT, state: 'salvesuaplanta' })}`);
+    console.log(`https://www.tiktok.com/v2/auth/authorize/?${form({ client_key: KEY, response_type: 'code', scope: 'user.info.basic,video.upload,video.publish', redirect_uri: REDIRECT, state: 'salvesuaplanta' })}`);
   } else if (args[0] === '--codigo') {
     if (!SECRET) throw new Error('Falta TIKTOK_CLIENT_SECRET no .env');
     const t = await tokenNovo({ grant_type: 'authorization_code', code: decodeURIComponent(args[1]), redirect_uri: REDIRECT });
     console.log('✓ TikTok autorizado. Escopos:', t.scope);
   } else {
     const fila = ler('conteudo/fila.json', { posts: [] });
-    const alvos = args[0] === '--enviar'
-      ? fila.posts.filter((p) => p.id === args[1])
+    // --direto: publica no perfil; sem ele, manda como rascunho
+    const direto = args.includes('--direto') || (process.env.TIKTOK_MODO || '').trim() === 'direto';
+    const id = args.find((a, i) => args[i - 1] === '--enviar');
+    const alvos = id
+      ? fila.posts.filter((p) => p.id === id)
       : fila.posts.filter((p) => p.tipo === 'reel' && p.status === 'publicado' && !p.tiktok && p.video);
     for (const p of alvos) {
-      const r = await enviarRascunho(path.join(RAIZ, 'docs', p.video));
+      const arq = path.join(RAIZ, 'docs', p.video);
+      const r = direto ? await publicarDireto(arq, legendaDe(p)) : await enviarRascunho(arq);
       p.tiktok = { ...r, quando: new Date().toISOString() };
       console.log(`✓ ${p.id}: ${r.status}`);
     }

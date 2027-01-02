@@ -13,8 +13,8 @@ if(q.get('code')){
 }else if(q.get('error')){
   c.innerHTML='<p>A autorização não foi concluída.</p>';
 }else{
-  const u='https://www.tiktok.com/v2/auth/authorize/?'+new URLSearchParams({client_key:KEY,response_type:'code',scope:'user.info.basic,video.upload',redirect_uri:RED,state:'salvesuaplanta'});
-  c.innerHTML='<p>Envia os vídeos de dicas do @salvesuaplanta para a sua caixa de entrada do TikTok, como rascunho, para você revisar e publicar.</p><p><a class="b" href="'+u+'">Conectar com o TikTok</a></p>';
+  const u='https://www.tiktok.com/v2/auth/authorize/?'+new URLSearchParams({client_key:KEY,response_type:'code',scope:'user.info.basic,video.upload,video.publish',redirect_uri:RED,state:'salvesuaplanta'});
+  c.innerHTML='<p>Publica no seu perfil do TikTok os vídeos de dicas do @salvesuaplanta (ou envia como rascunho para você revisar).</p><p><a class="b" href="'+u+'">Conectar com o TikTok</a></p>';
 }
 </script>
 <p><a href="privacidade.html">Política de privacidade</a> · <a href="termos.html">Termos de uso</a></p>

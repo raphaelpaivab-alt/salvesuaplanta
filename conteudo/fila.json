@@ -344,7 +344,12 @@
       "capa": "media/2027-01-10-reel-impossiveis-de-matar/capa.jpg",
       "publicado_em": "2027-01-01T22:01:21.699Z",
       "ig_media_id": "18194654809416687",
-      "link": "https://www.instagram.com/reel/Dhq02VCPdfD/"
+      "link": "https://www.instagram.com/reel/Dhq02VCPdfD/",
+      "tiktok": {
+        "publish_id": "v_inbox_file~v2.7726001725689169921",
+        "status": "SEND_TO_USER_INBOX",
+        "quando": "2027-01-02T00:34:50.735Z"
+      }
     },
     {
       "id": "2027-01-13-reel-vaso-sem-furo",

@@ -1,4 +1,5 @@
 {
-  "ok": null,
-  "onde": "aguardando a nuvem"
+  "ok": true,
+  "onde": "nuvem",
+  "desde": "2027-01-02T01:00:32.002Z"
 }

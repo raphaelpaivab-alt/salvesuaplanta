@@ -9,7 +9,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { RAIZ, ler, gravar } from './config.js';
 
-const KEY = (process.env.TIKTOK_CLIENT_KEY || '').trim();
+const KEY = (process.env.TIKTOK_CLIENT_KEY || 'sbawa1ukz2wkpsjp8a').trim(); // chave pública do app (Sandbox)
 const SECRET = (process.env.TIKTOK_CLIENT_SECRET || '').trim();
 const REDIRECT = 'https://raphaelpaivab-alt.github.io/salvesuaplanta/tiktok.html';
 const API = 'https://open.tiktokapis.com/v2';

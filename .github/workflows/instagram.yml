@@ -89,7 +89,7 @@ jobs:
         run: |
           git config user.name "insta-bot"
           git config user.email "insta-bot@users.noreply.github.com"
-          git add conteudo/fila.json conteudo/comentarios.json 2>/dev/null || true
+          git add conteudo/fila.json conteudo/comentarios.json conteudo/tiktok.json 2>/dev/null || true
           git diff --cached --quiet || git commit -m "estado: $(date -u +%Y-%m-%dT%H:%MZ)"
           # se alguem enviou algo durante a rodada, junta antes de salvar (evita publicar o mesmo post duas vezes)
           git pull --rebase --autostash

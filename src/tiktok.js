@@ -138,5 +138,12 @@ if (process.argv[1] && import.meta.url.endsWith(path.basename(process.argv[1])))
     }
     gravar('conteudo/fila.json', fila);
     console.log(`${alvos.length} vídeo(s) enviado(s) ao TikTok como rascunho.`);
+    // confere o acesso mesmo sem vídeo novo, e registra (sem nenhuma chave) para dar para acompanhar
+    let estado = { ok: true };
+    try { await token(); } catch (e) { estado = { ok: false, erro: e.message }; process.exitCode = 1; }
+    const antes = ler('conteudo/tiktok.json', {});
+    if (antes.ok !== estado.ok || antes.erro !== estado.erro)
+      gravar('conteudo/tiktok.json', { ...estado, desde: new Date().toISOString() });
+    console.log(estado.ok ? '✓ acesso ao TikTok ok' : `✗ acesso ao TikTok: ${estado.erro}`);
   }
 }

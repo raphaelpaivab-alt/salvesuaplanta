@@ -1,4 +1,4 @@
-// TikTok: envia os reels já publicados no Instagram como RASCUNHO para a caixa de entrada do TikTok
+// TikTok: envia os reels e carrosséis já publicados no Instagram como RASCUNHO para a caixa de entrada do TikTok
 // (Content Posting API, "Upload to TikTok"). Você abre o TikTok e toca em publicar.
 //   node src/tiktok.js --link            link para autorizar o app (uma vez)
 //   node src/tiktok.js --codigo <code>   troca o código da página de retorno pelo token (fica em tiktok-token.json, fora do git)
@@ -172,7 +172,7 @@ if (process.argv[1] && import.meta.url.endsWith(path.basename(process.argv[1])))
       }
     }
     gravar('conteudo/fila.json', fila);
-    console.log(`${alvos.length} vídeo(s) enviado(s) ao TikTok como rascunho.`);
+    console.log(`${alvos.length} post(s) enviado(s) ao TikTok.`);
     // confere o acesso mesmo sem vídeo novo, e registra (sem nenhuma chave) para dar para acompanhar
     const onde = process.env.GITHUB_ACTIONS ? 'nuvem' : 'pc';
     let estado = { ok: true, onde };

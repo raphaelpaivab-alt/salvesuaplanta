@@ -54,7 +54,7 @@ jobs:
         if: github.event_name == 'schedule' || inputs.tarefa == 'tudo' || inputs.tarefa == 'publicar'
         run: node src/publicar.js
 
-      # TikTok: cada reel ja publicado no Instagram vai como RASCUNHO para a caixa de entrada do TikTok.
+      # TikTok: cada reel e carrossel ja publicado no Instagram vai como RASCUNHO para a caixa de entrada do TikTok.
       # O token renovado fica guardado no cache do GitHub entre uma rodada e outra.
       - name: Recuperar token do TikTok
         if: ${{ !cancelled() && env.TIKTOK_CLIENT_SECRET != '' }}
@@ -63,7 +63,7 @@ jobs:
           path: tiktok-token.json
           key: tiktok-${{ github.run_id }}
           restore-keys: tiktok-
-      - name: Enviar reels ao TikTok (rascunho)
+      - name: Enviar reels e carrosseis ao TikTok (rascunho)
         if: ${{ !cancelled() && env.TIKTOK_CLIENT_SECRET != '' && (github.event_name == 'schedule' || inputs.tarefa == 'tudo' || inputs.tarefa == 'publicar') }}
         continue-on-error: true
         run: node src/tiktok.js

@@ -138,7 +138,14 @@
       "story_midia": "media/2027-01-05-erros-que-matam/story.jpg",
       "publicado_em": "2026-12-31T22:57:38.509Z",
       "ig_media_id": "17961802098340787",
-      "link": "https://www.instagram.com/p/DhoWkXLAN5W/"
+      "link": "https://www.instagram.com/p/DhoWkXLAN5W/",
+      "tiktok": {
+        "publish_id": "p_inbox_url~v2.7726012250003212309",
+        "status": "SEND_TO_USER_INBOX",
+        "modo": "rascunho",
+        "tipo": "fotos",
+        "quando": "2027-01-02T01:15:04.621Z"
+      }
     },
     {
       "id": "2027-01-05-erros-que-matam-story",

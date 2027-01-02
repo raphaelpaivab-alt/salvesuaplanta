@@ -49,7 +49,12 @@
       "capa": "media/2027-01-07-reel-teste-do-dedo/capa.jpg",
       "publicado_em": "2026-12-31T17:29:47.401Z",
       "ig_media_id": "18172600588421558",
-      "link": "https://www.instagram.com/reel/Dhnw-8bN86T/"
+      "link": "https://www.instagram.com/reel/Dhnw-8bN86T/",
+      "tiktok": {
+        "publish_id": "v_inbox_file~v2.7726006055527843861",
+        "status": "SEND_TO_USER_INBOX",
+        "quando": "2027-01-02T00:51:48.616Z"
+      }
     },
     {
       "id": "2027-01-07-reel-teste-do-dedo-story",

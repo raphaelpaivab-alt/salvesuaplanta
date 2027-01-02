@@ -127,9 +127,14 @@ if (process.argv[1] && import.meta.url.endsWith(path.basename(process.argv[1])))
       : fila.posts.filter((p) => p.tipo === 'reel' && p.status === 'publicado' && !p.tiktok && p.video);
     for (const p of alvos) {
       const arq = path.join(RAIZ, 'docs', p.video);
-      const r = direto ? await publicarDireto(arq, legendaDe(p)) : await enviarRascunho(arq);
-      p.tiktok = { ...r, quando: new Date().toISOString() };
-      console.log(`✓ ${p.id}: ${r.status}`);
+      try {
+        const r = direto ? await publicarDireto(arq, legendaDe(p)) : await enviarRascunho(arq);
+        p.tiktok = { ...r, quando: new Date().toISOString() };
+        console.log(`✓ ${p.id}: ${r.status}`);
+      } catch (e) {
+        console.log(`✗ ${p.id}: ${e.message}`);
+        process.exitCode = 1;
+      }
     }
     gravar('conteudo/fila.json', fila);
     console.log(`${alvos.length} vídeo(s) enviado(s) ao TikTok como rascunho.`);

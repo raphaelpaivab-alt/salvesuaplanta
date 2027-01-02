@@ -30,6 +30,9 @@ env:
   TELEGRAM_AVISO_CHAT_ID: ${{ secrets.TELEGRAM_AVISO_CHAT_ID }}
   # Botao de pausa: em Settings > Variables, crie PAUSADO = sim
   PAUSADO: ${{ vars.PAUSADO }}
+  TIKTOK_CLIENT_KEY: ${{ vars.TIKTOK_CLIENT_KEY }}
+  TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+  TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
 
 jobs:
   rodar:
@@ -50,6 +53,26 @@ jobs:
       - name: Publicar o que venceu
         if: github.event_name == 'schedule' || inputs.tarefa == 'tudo' || inputs.tarefa == 'publicar'
         run: node src/publicar.js
+
+      # TikTok: cada reel ja publicado no Instagram vai como RASCUNHO para a caixa de entrada do TikTok.
+      # O token renovado fica guardado no cache do GitHub entre uma rodada e outra.
+      - name: Recuperar token do TikTok
+        if: ${{ !cancelled() && env.TIKTOK_CLIENT_SECRET != '' }}
+        uses: actions/cache/restore@v4
+        with:
+          path: tiktok-token.json
+          key: tiktok-${{ github.run_id }}
+          restore-keys: tiktok-
+      - name: Enviar reels ao TikTok (rascunho)
+        if: ${{ !cancelled() && env.TIKTOK_CLIENT_SECRET != '' && (github.event_name == 'schedule' || inputs.tarefa == 'tudo' || inputs.tarefa == 'publicar') }}
+        continue-on-error: true
+        run: node src/tiktok.js
+      - name: Guardar token do TikTok
+        if: ${{ !cancelled() && env.TIKTOK_CLIENT_SECRET != '' && hashFiles('tiktok-token.json') != '' }}
+        uses: actions/cache/save@v4
+        with:
+          path: tiktok-token.json
+          key: tiktok-${{ github.run_id }}
 
       # Comentarios: junto com cada rodada de publicacao (a cada 15 min), das 8h as 23h de Brasilia (11-01 UTC).
       # As tarefas "tudo" e "comentarios" rodam a qualquer hora.

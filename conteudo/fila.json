@@ -256,7 +256,14 @@
       "story_midia": "media/2027-01-06-ficha-zamioculca/story.jpg",
       "publicado_em": "2027-01-01T15:01:01.580Z",
       "ig_media_id": "17979446526188473",
-      "link": "https://www.instagram.com/p/DhqE0BEpODP/"
+      "link": "https://www.instagram.com/p/DhqE0BEpODP/",
+      "tiktok": {
+        "publish_id": "p_inbox_url~v2.7726016658661263367",
+        "status": "SEND_TO_USER_INBOX",
+        "modo": "rascunho",
+        "tipo": "fotos",
+        "quando": "2027-01-02T01:30:46.864Z"
+      }
     },
     {
       "id": "2027-01-10-reel-impossiveis-de-matar",

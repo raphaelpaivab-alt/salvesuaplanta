@@ -455,9 +455,17 @@
         "#drenagem",
         "#jardinagemparainiciantes"
       ],
-      "status": "pendente",
+      "status": "publicado",
       "video": "media/2027-01-13-reel-vaso-sem-furo/reel.mp4",
-      "capa": "media/2027-01-13-reel-vaso-sem-furo/capa.jpg"
+      "capa": "media/2027-01-13-reel-vaso-sem-furo/capa.jpg",
+      "publicado_em": "2027-01-02T13:01:20.787Z",
+      "ig_media_id": "18198952558407349",
+      "link": "https://www.instagram.com/reel/Dhsb2LeJppE/",
+      "tiktok": {
+        "publish_id": "v_inbox_file~v2.7726194641464281108",
+        "status": "SEND_TO_USER_INBOX",
+        "quando": "2027-01-02T13:01:48.647Z"
+      }
     },
     {
       "id": "2027-01-08-sos-folha-amarela",
@@ -2255,6 +2263,16 @@
       "publicado_em": "2027-01-02T00:16:09.368Z",
       "ig_media_id": "18122305202597707",
       "link": "https://www.instagram.com/stories/salvesuaplanta/4065361987751540139"
+    },
+    {
+      "id": "2027-01-13-reel-vaso-sem-furo-story",
+      "tipo": "story",
+      "origem": "2027-01-13-reel-vaso-sem-furo",
+      "quando": "2027-01-02T12:01:20-03:00",
+      "status": "pendente",
+      "midias": [
+        "media/2027-01-13-reel-vaso-sem-furo/reel.mp4"
+      ]
     }
   ]
 }
